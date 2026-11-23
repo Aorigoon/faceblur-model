@@ -1,0 +1,39 @@
+{
+  "miap_min": 5,
+  "oid_min": 12,
+  "oid_topn": 0,
+  "v1_min": 5,
+  "seed": 44,
+  "miap_fresh_selected": 3774,
+  "oid_fresh_selected": 16960,
+  "candidates_total": 20734,
+  "v1_leftover_selected": 106,
+  "grand_total_selected": 20734,
+  "overlap_vs_v4_train_val": 0,
+  "selection": {
+    "miap_fresh": "remaining fresh MIAP train images with >= 5 MIAP person boxes (exhaustive boxes; pool 11,296)",
+    "oid_fresh": "fresh OID V7 train images (not MIAP train / v1 40k / v3 additions / v4 train+val) with >= 12 OID Person boxes",
+    "v1_leftover": "v1 40k images not in v4 train/val with >= 5 OID Person boxes; images already in faceblur-oid-face-train; labeled locally",
+    "seed": 44,
+    "disjoint_vs_v4_train_val_overlap": 0
+  },
+  "elapsed_seconds": 1.2,
+  "v1_leftover_outcome": {
+    "selected_ge5_person": 106,
+    "kept_after_v4_filters": 0,
+    "reason": "v1 leftovers with Person boxes are exactly the images v4 rejected: 893/905 Person boxes (98.7%) are IsDepiction=1 in the source data (overall leftover depiction rate 99.0%). Pool contributes 0 images; dropped.",
+    "detail": "v5_label_v1leftover.py counters: person_boxes_total 905, dropped_depiction 893, dropped_degenerate 12, images_no_valid_box 106"
+  },
+  "oid_depiction_check": {
+    "candidates": 16960,
+    "person_rows": 369680,
+    "depiction_rows": 30055,
+    "depiction_rate": 0.081,
+    "candidates_ge5_nondepiction": 15736,
+    "candidates_ge1_nondepiction": 16148,
+    "candidates_0_nondepiction": 812,
+    "face_rows_for_candidates": 7294,
+    "note": "fresh-OID pool is healthy (8.1% depiction vs 99% for v1 leftovers); ~812 candidates expected to drop in-kernel (0 valid boxes)"
+  },
+  "expected_kernel_yield_images": "~19,800 (16,148 OID with >=1 non-depiction box + ~3,700 MIAP)"
+}

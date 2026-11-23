@@ -1,0 +1,85 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795434370.332979    2950 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Failed to load /home/hatch/workspace/faceblur-model/.venv-export/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /home/hatch/workspace/faceblur-model/.venv-export/lib/python3.12/site-packages/torchao/_C_cutlass_90a.abi3.so
+Failed to load /home/hatch/workspace/faceblur-model/.venv-export/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /home/hatch/workspace/faceblur-model/.venv-export/lib/python3.12/site-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+W1123 11:46:17.778000 2950 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+[export] loaded /home/hatch/workspace/faceblur-model/modal-v5/output/best.pt (epoch 55, with_embed=False)
+[v5-litert] converting with litert_torch ...
+(00:00) [START] LiteRT-Torch Convert
+(00:00) [START] LiteRT-Torch Convert > Torch Export: serving_default
+(00:02) [START] LiteRT-Torch Convert > Torch Export: serving_default > 
+ExportedProgram Run Decompositions
+(00:04) [ DONE] LiteRT-Torch Convert > Torch Export: serving_default > 
+ExportedProgram Run Decompositions (+00:01)
+(00:04) [ DONE] LiteRT-Torch Convert > Torch Export: serving_default (+00:04)
+(00:04) [START] LiteRT-Torch Convert > Run FX Passes
+(00:04) [START] LiteRT-Torch Convert > Run FX Passes > ExportedProgram Run 
+Decompositions
+(00:08) [ DONE] LiteRT-Torch Convert > Run FX Passes > ExportedProgram Run 
+Decompositions (+00:03)
+(00:08) [ DONE] LiteRT-Torch Convert > Run FX Passes (+00:04)
+(00:08) [START] LiteRT-Torch Convert > Lower to MLIR: serving_default
+(00:08) [START] LiteRT-Torch Convert > Lower to MLIR: serving_default > 
+ExportedProgram Run Decompositions
+(00:12) [ DONE] LiteRT-Torch Convert > Lower to MLIR: serving_default > 
+ExportedProgram Run Decompositions (+00:04)
+(00:12) [START] LiteRT-Torch Convert > Lower to MLIR: serving_default > 
+ExportedProgram Run Decompositions
+(00:12) [ DONE] LiteRT-Torch Convert > Lower to MLIR: serving_default > 
+ExportedProgram Run Decompositions (+00:00)
+(00:12) [START] LiteRT-Torch Convert > Lower to MLIR: serving_default > Create 
+MLIR Module
+(00:15) [ DONE] LiteRT-Torch Convert > Lower to MLIR: serving_default > Create 
+MLIR Module (+00:02)
+(00:15) [ DONE] LiteRT-Torch Convert > Lower to MLIR: serving_default (+00:07)
+(00:15) [START] LiteRT-Torch Convert > Merge MLIR Modules
+(00:15) [ DONE] LiteRT-Torch Convert > Merge MLIR Modules (+00:00)
+(00:15) [START] LiteRT-Torch Convert > Run LiteRT Converter Passes
+(00:16) [ DONE] LiteRT-Torch Convert > Run LiteRT Converter Passes (+00:00)
+(00:16) [ DONE] LiteRT-Torch Convert (+00:16)
+(00:00) [START] Write Model to 
+/home/hatch/workspace/faceblur-model/exports-v5/faceblur-v5-float.tflite
+I0000 00:00:1795434397.106525    2950 flatbuffer_export.cc:4410] Estimated count of arithmetic ops: 11.222 G  ops, equivalently 5.611 G  MACs
+(00:00) [ DONE] Write Model to 
+/home/hatch/workspace/faceblur-model/exports-v5/faceblur-v5-float.tflite 
+(+00:00)
+[v5-litert] float .tflite: /home/hatch/workspace/faceblur-model/exports-v5/faceblur-v5-float.tflite (14379332 bytes)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+[v5-litert] float-vs-torch cls_p3: max diff 5.96e-06
+[v5-litert] float-vs-torch cls_p4: max diff 5.72e-06
+[v5-litert] float-vs-torch cls_p5: max diff 4.77e-06
+[v5-litert] float-vs-torch reg_p3: max diff 9.92e-05
+[v5-litert] float-vs-torch reg_p4: max diff 1.22e-04
+[v5-litert] float-vs-torch reg_p5: max diff 1.98e-04
+[v5-litert] float-vs-torch ctr_p3: max diff 1.39e-06
+[v5-litert] float-vs-torch ctr_p4: max diff 1.07e-06
+[v5-litert] float-vs-torch ctr_p5: max diff 1.07e-06
+[v5-litert] float tflite vs torch: 9 outputs, max diff 1.98e-04
+[v5-litert] tflite input: serving_default_args_0 [  1   3 384 384] <class 'numpy.float32'>
+[litert] calibration: 200 images from /home/hatch/workspace/faceblur-model/scratch/wider-val/images
+[v5-litert] signature 'serving_default', input name 'args_0'
+[v5-litert] quantizing (static_wi8_ai8) ...
+Running Calibration::   0%|          | 0/86000 [00:00<?, ?it/s]                                                               /home/hatch/workspace/faceblur-model/.venv-export/lib/python3.12/site-packages/ai_edge_litert/interpreter.py:480: UserWarning: Warning: Enabling `experimental_preserve_all_tensors` with the BUILTIN or AUTO op resolver is intended for debugging purposes only. Be aware that this can significantly increase memory usage by storing all intermediate tensors. If you encounter memory problems or are not actively debugging, consider disabling this option.
+  warnings.warn(
+Generating Quantization Parameters::   0%|          | 0/430 [00:00<?, ?it/s]Generating Quantization Parameters::  93%|█████████▎| 400/430 [00:00<00:00, 3996.55it/s]Generating Quantization Parameters:: 100%|██████████| 430/430 [00:00<00:00, 4088.83it/s]
+Applying Transformations to tensors::   0%|          | 0/570 [00:00<?, ?it/s]Applying Transformations to tensors:: 100%|██████████| 570/570 [00:00<00:00, 25784.10it/s]
+Model name: /home/hatch/workspace/faceblur-model/exports-v5/faceblur-v5-float.tflite
+Original model size: 13.71 MiB
+Quantized model size: 4.10 MiB
+Quantization Ratio: 0.30 (3.3x smaller)
+Total time: 192.78 ms
+[v5-litert] INT8 .tflite: /home/hatch/workspace/faceblur-model/exports-v5/faceblur-v5-int8.tflite (4296976 bytes, 4.30 MB)
+[v5-litert] INT8 input: serving_default_args_0 [  1   3 384 384] <class 'numpy.int8'>
+[v5-litert] INT8 outputs: 9, dtypes ["<class 'numpy.int8'>"]
+[v5-litert] int8-vs-float cls_p3: max diff 2.47e+00
+[v5-litert] int8-vs-float cls_p4: max diff 1.99e+00
+[v5-litert] int8-vs-float cls_p5: max diff 1.26e+00
+[v5-litert] int8-vs-float reg_p3: max diff 2.65e+01
+[v5-litert] int8-vs-float reg_p4: max diff 5.31e+01
+[v5-litert] int8-vs-float reg_p5: max diff 7.72e+01
+[v5-litert] int8-vs-float ctr_p3: max diff 6.80e-01
+[v5-litert] int8-vs-float ctr_p4: max diff 6.52e-01
+[v5-litert] int8-vs-float ctr_p5: max diff 4.43e-01
+[v5-litert] INT8 vs float max output diff: 7.72e+01
+[v5-litert] wrote /home/hatch/workspace/faceblur-model/exports-v5/tflite_info.json
+[v5-litert] DONE

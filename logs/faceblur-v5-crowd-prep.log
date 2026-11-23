@@ -1,0 +1,41 @@
+[{"stream_name":"stdout","time":1.666680207,"data":"[04:03:57] class-descriptions: downloading https://storage.googleapis.com/openimages/2018_04/class-descriptions-boxable.csv\n"}
+,{"stream_name":"stdout","time":1.9213126040000001,"data":"[04:03:57] class-descriptions: done 0 MB in 0s\n"}
+,{"stream_name":"stdout","time":1.9220221400000002,"data":"[04:03:57] class MIDs: {'Person': '/m/01g317', 'Human face': '/m/0dzct'}\n"}
+,{"stream_name":"stdout","time":2.680767478,"data":"[04:03:58] candidates: 20734 from /kaggle/input/datasets/zainislamicstudio/faceblur-v5-crowd-candidates/candidates.json (pools {'oid_fresh': 16960, 'miap_fresh': 3774}); selection: {'miap_fresh': 'remaining fresh MIAP train images with \u003e= 5 MIAP person boxes (exhaustive boxes; pool 11,296)', 'oid_fresh': 'fresh OID V7 train images (not MIAP train / v1 40k / v3 additions / v4 train+val) with \u003e= 12 OID Person boxes', 'v1_leftover': 'v1 40k images not in v4 train/val with \u003e= 5 OID Person boxes; images already in faceblur-oid-face-train; labeled locally', 'seed': 44, 'disjoint_vs_v4_train_val_overlap': 0}\n"}
+,{"stream_name":"stdout","time":2.689285198,"data":"[04:03:58] miap-boxes-train: downloading https://storage.googleapis.com/openimages/open_images_extended_miap/open_images_extended_miap_boxes_train.csv\n"}
+,{"stream_name":"stdout","time":3.142119682,"data":"[04:03:58] miap-boxes-train: done 37 MB in 0s\n"}
+,{"stream_name":"stdout","time":4.83642387,"data":"[04:04:00] MIAP scan: 0.37M rows, 3774 target images, 43999 person boxes\n"}
+,{"stream_name":"stdout","time":4.836483254,"data":"[04:04:00] train-annotations-bbox: downloading https://storage.googleapis.com/openimages/v6/oidv6-train-annotations-bbox.csv\n"}
+,{"stream_name":"stdout","time":16.460104451,"data":"[04:04:11] train-annotations-bbox: done 2258 MB in 12s\n"}
+,{"stream_name":"stdout","time":99.932414147,"data":"[04:05:35] OID scan: 14.6M rows, 16960 oid_fresh images with Person boxes (369680 boxes), 902 candidate images with face boxes (8855 faces) (83s)\n"}
+,{"stream_name":"stdout","time":131.634354161,"data":"[04:06:07]   downloads: attempted=2000 ok=2000 failed=0 (130s)\n"}
+,{"stream_name":"stdout","time":131.634541375,"data":"[04:06:07]   batch done: ok=2000 failed=0 (130s)\n"}
+,{"stream_name":"stdout","time":161.149537012,"data":"[04:06:36]   downloads: attempted=4000 ok=4000 failed=0 (159s)\n"}
+,{"stream_name":"stdout","time":161.149578546,"data":"[04:06:36]   batch done: ok=4000 failed=0 (159s)\n"}
+,{"stream_name":"stdout","time":191.016706244,"data":"[04:07:06]   downloads: attempted=6000 ok=6000 failed=0 (189s)\n"}
+,{"stream_name":"stdout","time":191.016745822,"data":"[04:07:06]   batch done: ok=6000 failed=0 (189s)\n"}
+,{"stream_name":"stdout","time":221.148567959,"data":"[04:07:36]   downloads: attempted=8000 ok=8000 failed=0 (219s)\n"}
+,{"stream_name":"stdout","time":221.148607431,"data":"[04:07:36]   batch done: ok=8000 failed=0 (219s)\n"}
+,{"stream_name":"stdout","time":250.071801895,"data":"[04:08:05]   downloads: attempted=10000 ok=10000 failed=0 (248s)\n"}
+,{"stream_name":"stdout","time":250.071920889,"data":"[04:08:05]   batch done: ok=10000 failed=0 (248s)\n"}
+,{"stream_name":"stdout","time":279.477490142,"data":"[04:08:34]   downloads: attempted=12000 ok=12000 failed=0 (278s)\n"}
+,{"stream_name":"stdout","time":279.477541568,"data":"[04:08:34]   batch done: ok=12000 failed=0 (278s)\n"}
+,{"stream_name":"stdout","time":309.375634863,"data":"[04:09:04]   downloads: attempted=14000 ok=14000 failed=0 (308s)\n"}
+,{"stream_name":"stdout","time":309.375679656,"data":"[04:09:04]   batch done: ok=14000 failed=0 (308s)\n"}
+,{"stream_name":"stdout","time":339.179544009,"data":"[04:09:34]   downloads: attempted=16000 ok=16000 failed=0 (338s)\n"}
+,{"stream_name":"stdout","time":339.179773522,"data":"[04:09:34]   batch done: ok=16000 failed=0 (338s)\n"}
+,{"stream_name":"stdout","time":369.338110919,"data":"[04:10:04]   downloads: attempted=18000 ok=18000 failed=0 (368s)\n"}
+,{"stream_name":"stdout","time":369.338150786,"data":"[04:10:04]   batch done: ok=18000 failed=0 (368s)\n"}
+,{"stream_name":"stdout","time":398.596770373,"data":"[04:10:34]   downloads: attempted=20000 ok=20000 failed=0 (397s)\n"}
+,{"stream_name":"stdout","time":398.596809736,"data":"[04:10:34]   batch done: ok=20000 failed=0 (397s)\n"}
+,{"stream_name":"stdout","time":409.231922488,"data":"[04:10:44]   batch done: ok=20734 failed=0 (408s)\n"}
+,{"stream_name":"stdout","time":409.270993791,"data":"[04:10:44] download phase done: ok=20734 failed=0 attempted=20734 (408s)\n"}
+,{"stream_name":"stdout","time":420.458073929,"data":"[04:10:55] DONE: 19442 images, 246278 boxes, 1.43 GB, 419s total\n"}
+,{"stream_name":"stdout","time":420.45811479,"data":"[04:10:55] output dir: /kaggle/working/faceblur-v5-crowd\n"}
+,{"stream_name":"stderr","time":423.911109053,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":423.911151632,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":424.378786315,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":424.378821264,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":426.697127271,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":428.250751821,"data":"[NbConvertApp] Writing 375742 bytes to __results__.html\n"}
+]

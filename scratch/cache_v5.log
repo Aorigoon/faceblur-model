@@ -1,0 +1,68 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+[export] loaded modal-v5/output/best.pt (epoch 55, with_embed=False)
+[tflite-coverage] tflite out 8 -> torch out 8 (max diff 4.43e-01)
+[tflite-coverage] tflite out 7 -> torch out 7 (max diff 6.52e-01)
+[tflite-coverage] tflite out 6 -> torch out 6 (max diff 6.80e-01)
+[tflite-coverage] tflite out 2 -> torch out 2 (max diff 1.26e+00)
+[tflite-coverage] tflite out 1 -> torch out 1 (max diff 1.99e+00)
+[tflite-coverage] tflite out 0 -> torch out 0 (max diff 2.47e+00)
+[tflite-coverage] tflite out 3 -> torch out 3 (max diff 2.65e+01)
+[tflite-coverage] tflite out 4 -> torch out 4 (max diff 5.31e+01)
+[tflite-coverage] tflite out 5 -> torch out 5 (max diff 7.72e+01)
+[tflite-vlog] output mapping (torch->tflite): [0, 1, 2, 3, 4, 5, 6, 7, 8]
+[cache] istanbul_istiklal: 1280x720 @ 50.00 fps, 2250 frames, 450 detect frames
+[cache] istanbul_istiklal: 50/450 detect frames, 3s
+[cache] istanbul_istiklal: 100/450 detect frames, 6s
+[cache] istanbul_istiklal: 150/450 detect frames, 10s
+[cache] istanbul_istiklal: 200/450 detect frames, 13s
+[cache] istanbul_istiklal: 250/450 detect frames, 16s
+[cache] istanbul_istiklal: 300/450 detect frames, 20s
+[cache] istanbul_istiklal: 350/450 detect frames, 23s
+[cache] istanbul_istiklal: 400/450 detect frames, 27s
+[cache] istanbul_istiklal: 450/450 detect frames, 30s
+[cache] istanbul_istiklal: 12220 detections in 30s -> eval/vlog_tflite_cache_v5/istanbul_istiklal.json
+[cache] london_oxford: 1280x720 @ 59.94 fps, 2697 frames, 450 detect frames
+[cache] london_oxford: 50/450 detect frames, 3s
+[cache] london_oxford: 100/450 detect frames, 7s
+[cache] london_oxford: 150/450 detect frames, 10s
+[cache] london_oxford: 200/450 detect frames, 14s
+[cache] london_oxford: 250/450 detect frames, 17s
+[cache] london_oxford: 300/450 detect frames, 21s
+[cache] london_oxford: 350/450 detect frames, 25s
+[cache] london_oxford: 400/450 detect frames, 28s
+[cache] london_oxford: 450/450 detect frames, 32s
+[cache] london_oxford: 18016 detections in 32s -> eval/vlog_tflite_cache_v5/london_oxford.json
+[cache] nyc_times_square: 1280x720 @ 29.97 fps, 1348 frames, 450 detect frames
+[cache] nyc_times_square: 50/450 detect frames, 4s
+[cache] nyc_times_square: 100/450 detect frames, 7s
+[cache] nyc_times_square: 150/450 detect frames, 11s
+[cache] nyc_times_square: 200/450 detect frames, 14s
+[cache] nyc_times_square: 250/450 detect frames, 18s
+[cache] nyc_times_square: 300/450 detect frames, 21s
+[cache] nyc_times_square: 350/450 detect frames, 23s
+[cache] nyc_times_square: 400/450 detect frames, 26s
+[cache] nyc_times_square: 450/450 detect frames, 29s
+[cache] nyc_times_square: 8036 detections in 29s -> eval/vlog_tflite_cache_v5/nyc_times_square.json
+[cache] tokyo_shibuya: 1280x720 @ 60.00 fps, 2700 frames, 450 detect frames
+[cache] tokyo_shibuya: 50/450 detect frames, 3s
+[cache] tokyo_shibuya: 100/450 detect frames, 6s
+[cache] tokyo_shibuya: 150/450 detect frames, 9s
+[cache] tokyo_shibuya: 200/450 detect frames, 12s
+[cache] tokyo_shibuya: 250/450 detect frames, 15s
+[cache] tokyo_shibuya: 300/450 detect frames, 17s
+[cache] tokyo_shibuya: 350/450 detect frames, 20s
+[cache] tokyo_shibuya: 400/450 detect frames, 23s
+[cache] tokyo_shibuya: 450/450 detect frames, 26s
+[cache] tokyo_shibuya: 33782 detections in 26s -> eval/vlog_tflite_cache_v5/tokyo_shibuya.json
+[cache] vlogger_saopaulo: 1280x720 @ 25.00 fps, 1000 frames, 500 detect frames
+[cache] vlogger_saopaulo: 50/500 detect frames, 3s
+[cache] vlogger_saopaulo: 100/500 detect frames, 6s
+[cache] vlogger_saopaulo: 150/500 detect frames, 8s
+[cache] vlogger_saopaulo: 200/500 detect frames, 11s
+[cache] vlogger_saopaulo: 250/500 detect frames, 14s
+[cache] vlogger_saopaulo: 300/500 detect frames, 17s
+[cache] vlogger_saopaulo: 350/500 detect frames, 19s
+[cache] vlogger_saopaulo: 400/500 detect frames, 22s
+[cache] vlogger_saopaulo: 450/500 detect frames, 25s
+[cache] vlogger_saopaulo: 500/500 detect frames, 28s
+[cache] vlogger_saopaulo: 3531 detections in 28s -> eval/vlog_tflite_cache_v5/vlogger_saopaulo.json

@@ -1,0 +1,558 @@
+[{"stream_name":"stderr","time":9.256179691,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.256252735,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.256260539,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.256265062,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.996865765,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.996902009,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.996907368,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.996911757,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.103098176,"data":"torch 2.11.0+cpu cuda: False\r\n"}
+,{"stream_name":"stdout","time":41.52539793,"data":"TF 2.21.0\r\n"}
+,{"stream_name":"stdout","time":41.959367902,"data":"cv2 4.14.0\r\n"}
+,{"stream_name":"stdout","time":76.824350434,"data":"google-genai 2.12.1 requires typing-extensions\u003c5.0.0,\u003e=4.14.0, but you have typing-extensions 4.12.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":76.82439009,"data":"langchain-protocol 0.0.20 requires typing-extensions\u003c5.0.0,\u003e=4.13.0, but you have typing-extensions 4.12.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":76.824395418,"data":"openai 2.54.0 requires typing-extensions\u003c5,\u003e=4.14, but you have typing-extensions 4.12.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":85.532740315,"data":"Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so\r\n"}
+,{"stream_name":"stdout","time":85.532780376,"data":"Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so\r\n"}
+,{"stream_name":"stdout","time":86.754873636,"data":"litert OK\r\n"}
+,{"stream_name":"stdout","time":92.813486447,"data":"onnxruntime OK 1.32.0\r\n"}
+,{"stream_name":"stdout","time":92.968234622,"data":"/dev/loop2       20G  144K   20G   1% /kaggle/working\r\n"}
+,{"stream_name":"stdout","time":93.084272772,"data":"=== input tree ===\r\n"}
+,{"stream_name":"stdout","time":93.084308011,"data":"/kaggle/input\r\n"}
+,{"stream_name":"stdout","time":93.084312786,"data":"/kaggle/input/datasets\r\n"}
+,{"stream_name":"stdout","time":93.084316557,"data":"/kaggle/input/datasets/zainislamicstudio\r\n"}
+,{"stream_name":"stdout","time":93.808457205,"data":"[setup] best.pt: 43050545 B (v4 ep47, verified)\n"}
+,{"stream_name":"stdout","time":93.808498707,"data":"copied model.py: 10223 B\n"}
+,{"stream_name":"stdout","time":93.808505507,"data":"copied train.py: 46899 B\n"}
+,{"stream_name":"stdout","time":93.808510683,"data":"copied export.py: 11477 B\n"}
+,{"stream_name":"stdout","time":94.024471226,"data":"copied tracker.py: 22304 B\n"}
+,{"stream_name":"stdout","time":94.024509977,"data":"copied eval_coverage.py: 13600 B\n"}
+,{"stream_name":"stdout","time":94.024517321,"data":"copied eval_coverage_tflite.py: 15094 B\n"}
+,{"stream_name":"stdout","time":94.024523409,"data":"copied tflite_litert.py: 9429 B\n"}
+,{"stream_name":"stdout","time":94.024546432,"data":"copied verify_tflite.py: 2593 B\n"}
+,{"stream_name":"stdout","time":94.024550802,"data":"[setup] code v5 markers OK\n"}
+,{"stream_name":"stdout","time":95.722244795,"data":"[setup] WIDER val images on disk: 3226\n"}
+,{"stream_name":"stdout","time":95.722276641,"data":"[setup] val COCO: 3226 images, 39112 faces\n"}
+,{"stream_name":"stdout","time":95.767941454,"data":"[setup] val: 0/200 sampled images missing\n"}
+,{"stream_name":"stdout","time":95.76797938,"data":"[setup] all mounts OK\n"}
+,{"stream_name":"stderr","time":97.713195873,"data":"/kaggle/working/export.py:96: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html\n"}
+,{"stream_name":"stderr","time":97.713266846,"data":"  torch.onnx.export(\n"}
+,{"stream_name":"stderr","time":97.916429837,"data":"/kaggle/working/export.py:96: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html\n"}
+,{"stream_name":"stderr","time":97.916479087,"data":"  torch.onnx.export(\n"}
+,{"stream_name":"stderr","time":97.916483469,"data":"\n"}
+,{"stream_name":"stderr","time":97.916486447,"data":"/kaggle/working/export.py:96: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html\n"}
+,{"stream_name":"stderr","time":97.916490093,"data":"  torch.onnx.export(\n"}
+,{"stream_name":"stdout","time":100.038557112,"data":"[export] loaded /kaggle/working/checkpoints/best.pt (epoch 47, with_embed=False)\n"}
+,{"stream_name":"stdout","time":100.038595904,"data":"[export] ONNX written: /kaggle/working/exports/faceblur-v4.onnx (14.25 MB, opset 13, dynamic batch)\n"}
+,{"stream_name":"stdout","time":100.038602189,"data":"[check] onnx.checker: OK\n"}
+,{"stream_name":"stdout","time":100.038607114,"data":"[check] onnxruntime: 9 outputs, max |torch - onnx| = 1.22e-04\n"}
+,{"stream_name":"stdout","time":100.03861186,"data":"[export] DONE\n"}
+,{"stream_name":"stdout","time":100.241286701,"data":"[export] loaded /kaggle/working/checkpoints/best.pt (epoch 47, with_embed=False)\n"}
+,{"stream_name":"stdout","time":100.241324417,"data":"[export] ONNX written: /kaggle/working/exports/faceblur-v4.onnx (14.25 MB, opset 13, dynamic batch)\n"}
+,{"stream_name":"stdout","time":100.241329525,"data":"[check] onnx.checker: OK\n"}
+,{"stream_name":"stdout","time":100.241334057,"data":"[check] onnxruntime: 9 outputs, max |torch - onnx| = 1.22e-04\n"}
+,{"stream_name":"stdout","time":100.241338344,"data":"[export] DONE\n"}
+,{"stream_name":"stdout","time":100.593983172,"data":"[onnx] opset_import: [('', 13)], outputs: 9, nodes: 382\n"}
+,{"stream_name":"stdout","time":100.594018291,"data":"[onnx] opset 13 VERIFIED\n"}
+,{"stream_name":"stdout","time":100.794741105,"data":"[tflite] calibration dir: /kaggle/input/datasets/zainislamicstudio/faceblur-widerface-val/images\n"}
+,{"stream_name":"stderr","time":104.678611199,"data":"Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so\n"}
+,{"stream_name":"stderr","time":104.679001942,"data":"Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so\n"}
+,{"stream_name":"stderr","time":104.881490014,"data":"Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so\n"}
+,{"stream_name":"stderr","time":104.881525061,"data":"Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so\n"}
+,{"stream_name":"stderr","time":104.88153163,"data":"\n"}
+,{"stream_name":"stderr","time":104.881536307,"data":"Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so\n"}
+,{"stream_name":"stderr","time":104.881541352,"data":"Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so\n"}
+,{"stream_name":"stdout","time":105.921725157,"data":"[export] loaded /kaggle/working/checkpoints/best.pt (epoch 47, with_embed=False)\n"}
+,{"stream_name":"stdout","time":105.921766407,"data":"[litert] converting with litert_torch ...\n"}
+,{"stream_name":"stdout","time":105.924833325,"data":"(00:00) [START] LiteRT-Torch Convert\n"}
+,{"stream_name":"stdout","time":105.927069446,"data":"(00:00) [START] LiteRT-Torch Convert \u003e Torch Export: serving_default\n"}
+,{"stream_name":"stdout","time":106.123946729,"data":"[export] loaded /kaggle/working/checkpoints/best.pt (epoch 47, with_embed=False)\n"}
+,{"stream_name":"stdout","time":106.123971281,"data":"[litert] converting with litert_torch ...\n"}
+,{"stream_name":"stdout","time":106.123976906,"data":"(00:00) [START] LiteRT-Torch Convert\n"}
+,{"stream_name":"stdout","time":106.123981519,"data":"(00:00) [START] LiteRT-Torch Convert \u003e Torch Export: serving_default\n"}
+,{"stream_name":"stdout","time":110.006610809,"data":"(00:04) [START] LiteRT-Torch Convert \u003e Torch Export: serving_default \u003e \n"}
+,{"stream_name":"stdout","time":110.006652663,"data":"ExportedProgram Run Decompositions\n"}
+,{"stream_name":"stdout","time":110.209687692,"data":"(00:04) [START] LiteRT-Torch Convert \u003e Torch Export: serving_default \u003e \n"}
+,{"stream_name":"stdout","time":110.209727695,"data":"ExportedProgram Run Decompositions\n"}
+,{"stream_name":"stderr","time":112.056148065,"data":"/usr/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.\n"}
+,{"stream_name":"stderr","time":112.056190264,"data":"  return cls.__new__(cls, *args)\n"}
+,{"stream_name":"stdout","time":112.098685341,"data":"(00:06) [ DONE] LiteRT-Torch Convert \u003e Torch Export: serving_default \u003e \n"}
+,{"stream_name":"stdout","time":112.098725636,"data":"ExportedProgram Run Decompositions (+00:02)\n"}
+,{"stream_name":"stdout","time":112.099632428,"data":"(00:06) [ DONE] LiteRT-Torch Convert \u003e Torch Export: serving_default (+00:06)\n"}
+,{"stream_name":"stdout","time":112.100303849,"data":"(00:06) [START] LiteRT-Torch Convert \u003e Run FX Passes\n"}
+,{"stream_name":"stderr","time":112.259773108,"data":"/usr/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.\n"}
+,{"stream_name":"stderr","time":112.259811812,"data":"  return cls.__new__(cls, *args)\n"}
+,{"stream_name":"stderr","time":112.259816357,"data":"\n"}
+,{"stream_name":"stderr","time":112.259819189,"data":"/usr/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.\n"}
+,{"stream_name":"stderr","time":112.259823545,"data":"  return cls.__new__(cls, *args)\n"}
+,{"stream_name":"stdout","time":112.302337467,"data":"(00:06) [ DONE] LiteRT-Torch Convert \u003e Torch Export: serving_default \u003e \n"}
+,{"stream_name":"stdout","time":112.30237557,"data":"ExportedProgram Run Decompositions (+00:02)\n"}
+,{"stream_name":"stdout","time":112.302379879,"data":"(00:06) [ DONE] LiteRT-Torch Convert \u003e Torch Export: serving_default (+00:06)\n"}
+,{"stream_name":"stdout","time":112.302383147,"data":"(00:06) [START] LiteRT-Torch Convert \u003e Run FX Passes\n"}
+,{"stream_name":"stdout","time":112.318515347,"data":"(00:06) [START] LiteRT-Torch Convert \u003e Run FX Passes \u003e ExportedProgram Run \n"}
+,{"stream_name":"stdout","time":112.318549393,"data":"Decompositions\n"}
+,{"stream_name":"stdout","time":112.521581453,"data":"(00:06) [START] LiteRT-Torch Convert \u003e Run FX Passes \u003e ExportedProgram Run \n"}
+,{"stream_name":"stdout","time":112.52161932,"data":"Decompositions\n"}
+,{"stream_name":"stderr","time":115.236577194,"data":"/usr/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.\n"}
+,{"stream_name":"stderr","time":115.236617149,"data":"  return cls.__new__(cls, *args)\n"}
+,{"stream_name":"stdout","time":115.334572627,"data":"(00:09) [ DONE] LiteRT-Torch Convert \u003e Run FX Passes \u003e ExportedProgram Run \n"}
+,{"stream_name":"stdout","time":115.334608942,"data":"Decompositions (+00:03)\n"}
+,{"stream_name":"stderr","time":115.439629557,"data":"/usr/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.\n"}
+,{"stream_name":"stderr","time":115.439667801,"data":"  return cls.__new__(cls, *args)\n"}
+,{"stream_name":"stderr","time":115.439672009,"data":"\n"}
+,{"stream_name":"stderr","time":115.439674905,"data":"/usr/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.\n"}
+,{"stream_name":"stderr","time":115.439678122,"data":"  return cls.__new__(cls, *args)\n"}
+,{"stream_name":"stdout","time":115.453794655,"data":"(00:09) [ DONE] LiteRT-Torch Convert \u003e Run FX Passes (+00:03)\n"}
+,{"stream_name":"stdout","time":115.456466628,"data":"(00:09) [START] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default\n"}
+,{"stream_name":"stdout","time":115.461053851,"data":"(00:09) [START] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default \u003e \n"}
+,{"stream_name":"stdout","time":115.461076352,"data":"ExportedProgram Run Decompositions\n"}
+,{"stream_name":"stdout","time":115.537429413,"data":"(00:09) [ DONE] LiteRT-Torch Convert \u003e Run FX Passes \u003e ExportedProgram Run \n"}
+,{"stream_name":"stdout","time":115.537469429,"data":"Decompositions (+00:03)\n"}
+,{"stream_name":"stdout","time":115.537473561,"data":"(00:09) [ DONE] LiteRT-Torch Convert \u003e Run FX Passes (+00:03)\n"}
+,{"stream_name":"stdout","time":115.537476758,"data":"(00:09) [START] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default\n"}
+,{"stream_name":"stdout","time":115.53751205,"data":"(00:09) [START] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default \u003e \n"}
+,{"stream_name":"stdout","time":115.537518445,"data":"ExportedProgram Run Decompositions\n"}
+,{"stream_name":"stderr","time":119.763032009,"data":"/usr/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.\n"}
+,{"stream_name":"stderr","time":119.763074253,"data":"  return cls.__new__(cls, *args)\n"}
+,{"stream_name":"stdout","time":119.906375748,"data":"(00:13) [ DONE] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default \u003e \n"}
+,{"stream_name":"stdout","time":119.906414341,"data":"ExportedProgram Run Decompositions (+00:04)\n"}
+,{"stream_name":"stdout","time":119.911138438,"data":"(00:13) [START] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default \u003e \n"}
+,{"stream_name":"stdout","time":119.911169926,"data":"ExportedProgram Run Decompositions\n"}
+,{"stream_name":"stdout","time":119.912926274,"data":"(00:13) [ DONE] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default \u003e \n"}
+,{"stream_name":"stdout","time":119.9129447,"data":"ExportedProgram Run Decompositions (+00:00)\n"}
+,{"stream_name":"stdout","time":119.919222281,"data":"(00:13) [START] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default \u003e Create \n"}
+,{"stream_name":"stdout","time":119.919242109,"data":"MLIR Module\n"}
+,{"stream_name":"stderr","time":119.966563375,"data":"/usr/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.\n"}
+,{"stream_name":"stderr","time":119.966595782,"data":"  return cls.__new__(cls, *args)\n"}
+,{"stream_name":"stderr","time":119.966600163,"data":"\n"}
+,{"stream_name":"stderr","time":119.966603771,"data":"/usr/lib/python3.13/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.\n"}
+,{"stream_name":"stderr","time":119.966607801,"data":"  return cls.__new__(cls, *args)\n"}
+,{"stream_name":"stdout","time":120.110799985,"data":"(00:13) [ DONE] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default \u003e \n"}
+,{"stream_name":"stdout","time":120.110860459,"data":"ExportedProgram Run Decompositions (+00:04)\n"}
+,{"stream_name":"stdout","time":120.110867447,"data":"(00:13) [START] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default \u003e \n"}
+,{"stream_name":"stdout","time":120.11087265,"data":"ExportedProgram Run Decompositions\n"}
+,{"stream_name":"stdout","time":120.110877238,"data":"(00:13) [ DONE] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default \u003e \n"}
+,{"stream_name":"stdout","time":120.110881927,"data":"ExportedProgram Run Decompositions (+00:00)\n"}
+,{"stream_name":"stdout","time":120.11088684,"data":"(00:13) [START] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default \u003e Create \n"}
+,{"stream_name":"stdout","time":120.110891879,"data":"MLIR Module\n"}
+,{"stream_name":"stdout","time":122.67017991,"data":"(00:16) [ DONE] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default \u003e Create \n"}
+,{"stream_name":"stdout","time":122.670246678,"data":"MLIR Module (+00:02)\n"}
+,{"stream_name":"stdout","time":122.671747,"data":"(00:16) [ DONE] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default (+00:07)\n"}
+,{"stream_name":"stdout","time":122.672882662,"data":"(00:16) [START] LiteRT-Torch Convert \u003e Merge MLIR Modules\n"}
+,{"stream_name":"stdout","time":122.677075956,"data":"(00:16) [ DONE] LiteRT-Torch Convert \u003e Merge MLIR Modules (+00:00)\n"}
+,{"stream_name":"stdout","time":122.677861566,"data":"(00:16) [START] LiteRT-Torch Convert \u003e Run LiteRT Converter Passes\n"}
+,{"stream_name":"stdout","time":122.873833397,"data":"(00:16) [ DONE] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default \u003e Create \n"}
+,{"stream_name":"stdout","time":122.886754219,"data":"MLIR Module (+00:02)\n"}
+,{"stream_name":"stdout","time":122.886773367,"data":"(00:16) [ DONE] LiteRT-Torch Convert \u003e Lower to MLIR: serving_default (+00:07)\n"}
+,{"stream_name":"stdout","time":122.886778691,"data":"(00:16) [START] LiteRT-Torch Convert \u003e Merge MLIR Modules\n"}
+,{"stream_name":"stdout","time":122.886783044,"data":"(00:16) [ DONE] LiteRT-Torch Convert \u003e Merge MLIR Modules (+00:00)\n"}
+,{"stream_name":"stdout","time":122.886787064,"data":"(00:16) [START] LiteRT-Torch Convert \u003e Run LiteRT Converter Passes\n"}
+,{"stream_name":"stdout","time":123.499898273,"data":"(00:17) [ DONE] LiteRT-Torch Convert \u003e Run LiteRT Converter Passes (+00:00)\n"}
+,{"stream_name":"stdout","time":123.502060633,"data":"(00:17) [ DONE] LiteRT-Torch Convert (+00:17)\n"}
+,{"stream_name":"stdout","time":123.502886381,"data":"(00:00) [START] Write Model to /kaggle/working/exports/faceblur-v1-float.tflite\n"}
+,{"stream_name":"stdout","time":123.546602394,"data":"(00:00) [ DONE] Write Model to /kaggle/working/exports/faceblur-v1-float.tflite \n"}
+,{"stream_name":"stdout","time":123.546633372,"data":"(+00:00)\n"}
+,{"stream_name":"stdout","time":123.546638809,"data":"[litert] float .tflite: /kaggle/working/exports/faceblur-v1-float.tflite (14379332 bytes)\n"}
+,{"stream_name":"stdout","time":123.702920687,"data":"(00:17) [ DONE] LiteRT-Torch Convert \u003e Run LiteRT Converter Passes (+00:00)\n"}
+,{"stream_name":"stdout","time":123.70296483,"data":"(00:17) [ DONE] LiteRT-Torch Convert (+00:17)\n"}
+,{"stream_name":"stdout","time":123.70297101,"data":"(00:00) [START] Write Model to /kaggle/working/exports/faceblur-v1-float.tflite\n"}
+,{"stream_name":"stdout","time":123.702975761,"data":"(00:00) [ DONE] Write Model to /kaggle/working/exports/faceblur-v1-float.tflite \n"}
+,{"stream_name":"stdout","time":123.70297933,"data":"(+00:00)\n"}
+,{"stream_name":"stdout","time":123.703000434,"data":"[litert] float .tflite: /kaggle/working/exports/faceblur-v1-float.tflite (14379332 bytes)\n"}
+,{"stream_name":"stderr","time":123.898977,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":123.899010739,"data":"I0000 00:00:1795389012.204116     138 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":124.102056507,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":124.102086741,"data":"I0000 00:00:1795389012.204116     138 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":124.10209249,"data":"\n"}
+,{"stream_name":"stderr","time":124.102096608,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":124.102100952,"data":"I0000 00:00:1795389012.204116     138 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":125.915090629,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":125.915118542,"data":"I0000 00:00:1795389014.220147     138 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":126.118230778,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":126.118272217,"data":"I0000 00:00:1795389014.220147     138 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":126.118284709,"data":"\n"}
+,{"stream_name":"stderr","time":126.118288401,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":126.118291645,"data":"I0000 00:00:1795389014.220147     138 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":128.0440956,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in\n"}
+,{"stream_name":"stderr","time":128.04412928,"data":"    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.\n"}
+,{"stream_name":"stderr","time":128.044133085,"data":"    See the [migration guide](https://ai.google.dev/edge/litert/migration)\n"}
+,{"stream_name":"stderr","time":128.044136023,"data":"    for details.\n"}
+,{"stream_name":"stderr","time":128.044138707,"data":"    \n"}
+,{"stream_name":"stderr","time":128.04414133,"data":"  warnings.warn(_INTERPRETER_DELETION_WARNING)\n"}
+,{"stream_name":"stderr","time":128.091941514,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stderr","time":128.24738323,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in\n"}
+,{"stream_name":"stderr","time":128.247420605,"data":"    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.\n"}
+,{"stream_name":"stderr","time":128.247424856,"data":"    See the [migration guide](https://ai.google.dev/edge/litert/migration)\n"}
+,{"stream_name":"stderr","time":128.247427975,"data":"    for details.\n"}
+,{"stream_name":"stderr","time":128.247431342,"data":"    \n"}
+,{"stream_name":"stderr","time":128.247449847,"data":"  warnings.warn(_INTERPRETER_DELETION_WARNING)\n"}
+,{"stream_name":"stderr","time":128.247454558,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stderr","time":128.247459253,"data":"\n"}
+,{"stream_name":"stderr","time":128.247463793,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in\n"}
+,{"stream_name":"stderr","time":128.247468989,"data":"    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.\n"}
+,{"stream_name":"stderr","time":128.247473709,"data":"    See the [migration guide](https://ai.google.dev/edge/litert/migration)\n"}
+,{"stream_name":"stderr","time":128.247477912,"data":"    for details.\n"}
+,{"stream_name":"stderr","time":128.247481739,"data":"    \n"}
+,{"stream_name":"stderr","time":128.247485566,"data":"  warnings.warn(_INTERPRETER_DELETION_WARNING)\n"}
+,{"stream_name":"stderr","time":128.247489451,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stdout","time":128.413913414,"data":"[litert] float-vs-torch cls_p3: max diff 5.25e-06\n"}
+,{"stream_name":"stdout","time":128.413953369,"data":"[litert] float-vs-torch cls_p4: max diff 4.77e-06\n"}
+,{"stream_name":"stdout","time":128.413963425,"data":"[litert] float-vs-torch cls_p5: max diff 5.72e-06\n"}
+,{"stream_name":"stdout","time":128.413982034,"data":"[litert] float-vs-torch reg_p3: max diff 9.54e-05\n"}
+,{"stream_name":"stdout","time":128.413987322,"data":"[litert] float-vs-torch reg_p4: max diff 1.37e-04\n"}
+,{"stream_name":"stdout","time":128.413991064,"data":"[litert] float-vs-torch reg_p5: max diff 2.14e-04\n"}
+,{"stream_name":"stdout","time":128.413995306,"data":"[litert] float-vs-torch ctr_p3: max diff 1.79e-06\n"}
+,{"stream_name":"stdout","time":128.413999095,"data":"[litert] float-vs-torch ctr_p4: max diff 1.43e-06\n"}
+,{"stream_name":"stdout","time":128.414003028,"data":"[litert] float-vs-torch ctr_p5: max diff 1.37e-06\n"}
+,{"stream_name":"stdout","time":128.414008038,"data":"[litert] float tflite vs torch: 9 outputs, max diff 2.14e-04\n"}
+,{"stream_name":"stdout","time":128.414014235,"data":"[litert] tflite input: serving_default_args_0 [  1   3 384 384] \u003cclass 'numpy.float32'\u003e\n"}
+,{"stream_name":"stdout","time":128.616223789,"data":"[litert] float-vs-torch cls_p3: max diff 5.25e-06\n"}
+,{"stream_name":"stdout","time":128.616259004,"data":"[litert] float-vs-torch cls_p4: max diff 4.77e-06\n"}
+,{"stream_name":"stdout","time":128.616264459,"data":"[litert] float-vs-torch cls_p5: max diff 5.72e-06\n"}
+,{"stream_name":"stdout","time":128.616268544,"data":"[litert] float-vs-torch reg_p3: max diff 9.54e-05\n"}
+,{"stream_name":"stdout","time":128.616272621,"data":"[litert] float-vs-torch reg_p4: max diff 1.37e-04\n"}
+,{"stream_name":"stdout","time":128.616276485,"data":"[litert] float-vs-torch reg_p5: max diff 2.14e-04\n"}
+,{"stream_name":"stdout","time":128.616280423,"data":"[litert] float-vs-torch ctr_p3: max diff 1.79e-06\n"}
+,{"stream_name":"stdout","time":128.616284362,"data":"[litert] float-vs-torch ctr_p4: max diff 1.43e-06\n"}
+,{"stream_name":"stdout","time":128.616288318,"data":"[litert] float-vs-torch ctr_p5: max diff 1.37e-06\n"}
+,{"stream_name":"stdout","time":128.616292244,"data":"[litert] float tflite vs torch: 9 outputs, max diff 2.14e-04\n"}
+,{"stream_name":"stdout","time":128.616296373,"data":"[litert] tflite input: serving_default_args_0 [  1   3 384 384] \u003cclass 'numpy.float32'\u003e\n"}
+,{"stream_name":"stdout","time":138.892027209,"data":"[litert] calibration: 200 images from /kaggle/input/datasets/zainislamicstudio/faceblur-widerface-val/images\n"}
+,{"stream_name":"stdout","time":138.892067555,"data":"[litert] signature 'serving_default', input name 'args_0'\n"}
+,{"stream_name":"stdout","time":138.892073001,"data":"[litert] quantizing (static_wi8_ai8) ...\n"}
+,{"stream_name":"stderr","time":139.040783829,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stdout","time":139.107265647,"data":"[litert] calibration: 200 images from /kaggle/input/datasets/zainislamicstudio/faceblur-widerface-val/images\n"}
+,{"stream_name":"stdout","time":139.107295017,"data":"[litert] signature 'serving_default', input name 'args_0'\n"}
+,{"stream_name":"stdout","time":139.107300909,"data":"[litert] quantizing (static_wi8_ai8) ...\n"}
+,{"stream_name":"stderr","time":139.25673908,"data":"\rRunning Calibration::   0%|          | 0/86000 [00:00\u003c?, ?it/s]INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stderr","time":139.256786539,"data":"\rRunning Calibration::   0%|          | 0/86000 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":139.256792448,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stderr","time":177.189898471,"data":"\rRunning Calibration::   0%|          | 0/86000 [00:00\u003c?, ?it/s]\r                                                               \r/usr/local/lib/python3.13/dist-packages/ai_edge_litert/interpreter.py:480: UserWarning: Warning: Enabling `experimental_preserve_all_tensors` with the BUILTIN or AUTO op resolver is intended for debugging purposes only. Be aware that this can significantly increase memory usage by storing all intermediate tensors. If you encounter memory problems or are not actively debugging, consider disabling this option.\n"}
+,{"stream_name":"stderr","time":177.189963434,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":177.350639154,"data":"\rGenerating Quantization Parameters::   0%|          | 0/430 [00:00\u003c?, ?it/s]\rGenerating Quantization Parameters::  79%|███████▉  | 339/430 [00:00\u003c00:00, 3386.75it/s]\rGenerating Quantization Parameters:: 100%|██████████| 430/430 [00:00\u003c00:00, 3687.22it/s]\n"}
+,{"stream_name":"stderr","time":177.386356864,"data":"\rApplying Transformations to tensors::   0%|          | 0/570 [00:00\u003c?, ?it/s]\r                                                               \r/usr/local/lib/python3.13/dist-packages/ai_edge_litert/interpreter.py:480: UserWarning: Warning: Enabling `experimental_preserve_all_tensors` with the BUILTIN or AUTO op resolver is intended for debugging purposes only. Be aware that this can significantly increase memory usage by storing all intermediate tensors. If you encounter memory problems or are not actively debugging, consider disabling this option.\n"}
+,{"stream_name":"stderr","time":177.386393607,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":177.386397392,"data":"\rGenerating Quantization Parameters::   0%|          | 0/430 [00:00\u003c?, ?it/s]\rGenerating Quantization Parameters::  79%|███████▉  | 339/430 [00:00\u003c00:00, 3386.75it/s]\rGenerating Quantization Parameters:: 100%|██████████| 430/430 [00:00\u003c00:00, 3687.22it/s]\n"}
+,{"stream_name":"stderr","time":177.386401862,"data":"\rApplying Transformations to tensors::   0%|          | 0/570 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":177.386405316,"data":"\r                                                               \r/usr/local/lib/python3.13/dist-packages/ai_edge_litert/interpreter.py:480: UserWarning: Warning: Enabling `experimental_preserve_all_tensors` with the BUILTIN or AUTO op resolver is intended for debugging purposes only. Be aware that this can significantly increase memory usage by storing all intermediate tensors. If you encounter memory problems or are not actively debugging, consider disabling this option.\n"}
+,{"stream_name":"stderr","time":177.386426902,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":177.386431219,"data":"\rGenerating Quantization Parameters::   0%|          | 0/430 [00:00\u003c?, ?it/s]\rGenerating Quantization Parameters::  79%|███████▉  | 339/430 [00:00\u003c00:00, 3386.75it/s]\rGenerating Quantization Parameters:: 100%|██████████| 430/430 [00:00\u003c00:00, 3687.22it/s]\n"}
+,{"stream_name":"stderr","time":177.403367833,"data":"\rApplying Transformations to tensors::   0%|          | 0/570 [00:00\u003c?, ?it/s]\rApplying Transformations to tensors:: 100%|██████████| 570/570 [00:00\u003c00:00, 17869.45it/s]\n"}
+,{"stream_name":"stdout","time":177.460877874,"data":"Model name: /kaggle/working/exports/faceblur-v1-float.tflite\n"}
+,{"stream_name":"stdout","time":177.460906666,"data":"Original model size: 13.71 MiB\n"}
+,{"stream_name":"stdout","time":177.460912167,"data":"Quantized model size: 4.10 MiB\n"}
+,{"stream_name":"stdout","time":177.460916703,"data":"Quantization Ratio: 0.30 (3.3x smaller)\n"}
+,{"stream_name":"stdout","time":177.460920434,"data":"Total time: 224.66 ms\n"}
+,{"stream_name":"stdout","time":177.460924391,"data":"[litert] INT8 .tflite: /kaggle/working/exports/faceblur-v4-int8.tflite (4296976 bytes, 4.30 MB)\n"}
+,{"stream_name":"stderr","time":177.607313877,"data":"\rApplying Transformations to tensors:: 100%|██████████| 570/570 [00:00\u003c00:00, 17869.45it/s]\n"}
+,{"stream_name":"stderr","time":177.607374438,"data":"\n"}
+,{"stream_name":"stderr","time":177.607379826,"data":"\rApplying Transformations to tensors:: 100%|██████████| 570/570 [00:00\u003c00:00, 17869.45it/s]\n"}
+,{"stream_name":"stdout","time":177.664076296,"data":"Model name: /kaggle/working/exports/faceblur-v1-float.tflite\n"}
+,{"stream_name":"stdout","time":177.664121881,"data":"Original model size: 13.71 MiB\n"}
+,{"stream_name":"stdout","time":177.664127205,"data":"Quantized model size: 4.10 MiB\n"}
+,{"stream_name":"stdout","time":177.664131741,"data":"Quantization Ratio: 0.30 (3.3x smaller)\n"}
+,{"stream_name":"stdout","time":177.6641363,"data":"Total time: 224.66 ms\n"}
+,{"stream_name":"stdout","time":177.664140565,"data":"[litert] INT8 .tflite: /kaggle/working/exports/faceblur-v4-int8.tflite (4296976 bytes, 4.30 MB)\n"}
+,{"stream_name":"stdout","time":177.724650402,"data":"[litert] INT8 input: serving_default_args_0 [  1   3 384 384] \u003cclass 'numpy.int8'\u003e\n"}
+,{"stream_name":"stdout","time":177.724685812,"data":"[litert] INT8 outputs: 9, dtypes [\"\u003cclass 'numpy.int8'\u003e\"]\n"}
+,{"stream_name":"stdout","time":177.725040734,"data":"[litert] int8-vs-float cls_p3: max diff 3.00e+00\n"}
+,{"stream_name":"stdout","time":177.725054726,"data":"[litert] int8-vs-float cls_p4: max diff 1.46e+00\n"}
+,{"stream_name":"stdout","time":177.725059967,"data":"[litert] int8-vs-float cls_p5: max diff 9.02e-01\n"}
+,{"stream_name":"stdout","time":177.725064163,"data":"[litert] int8-vs-float reg_p3: max diff 5.17e+01\n"}
+,{"stream_name":"stdout","time":177.725068283,"data":"[litert] int8-vs-float reg_p4: max diff 4.87e+01\n"}
+,{"stream_name":"stdout","time":177.72507228,"data":"[litert] int8-vs-float reg_p5: max diff 8.12e+01\n"}
+,{"stream_name":"stdout","time":177.725076287,"data":"[litert] int8-vs-float ctr_p3: max diff 1.10e+00\n"}
+,{"stream_name":"stdout","time":177.725080842,"data":"[litert] int8-vs-float ctr_p4: max diff 4.09e-01\n"}
+,{"stream_name":"stdout","time":177.72508511,"data":"[litert] int8-vs-float ctr_p5: max diff 4.90e-01\n"}
+,{"stream_name":"stdout","time":177.725089874,"data":"[litert] INT8 vs float max output diff: 8.12e+01\n"}
+,{"stream_name":"stdout","time":177.725457934,"data":"[litert] wrote /kaggle/working/exports/tflite_info.json\n"}
+,{"stream_name":"stdout","time":177.730286971,"data":"[litert] DONE\n"}
+,{"stream_name":"stdout","time":177.927255933,"data":"[litert] INT8 input: serving_default_args_0 [  1   3 384 384] \u003cclass 'numpy.int8'\u003e\n"}
+,{"stream_name":"stdout","time":177.927290139,"data":"[litert] INT8 outputs: 9, dtypes [\"\u003cclass 'numpy.int8'\u003e\"]\n"}
+,{"stream_name":"stdout","time":177.927295575,"data":"[litert] int8-vs-float cls_p3: max diff 3.00e+00\n"}
+,{"stream_name":"stdout","time":177.927299502,"data":"[litert] int8-vs-float cls_p4: max diff 1.46e+00\n"}
+,{"stream_name":"stdout","time":177.927303304,"data":"[litert] int8-vs-float cls_p5: max diff 9.02e-01\n"}
+,{"stream_name":"stdout","time":177.927307033,"data":"[litert] int8-vs-float reg_p3: max diff 5.17e+01\n"}
+,{"stream_name":"stdout","time":177.927310706,"data":"[litert] int8-vs-float reg_p4: max diff 4.87e+01\n"}
+,{"stream_name":"stdout","time":177.927314604,"data":"[litert] int8-vs-float reg_p5: max diff 8.12e+01\n"}
+,{"stream_name":"stdout","time":177.927318621,"data":"[litert] int8-vs-float ctr_p3: max diff 1.10e+00\n"}
+,{"stream_name":"stdout","time":177.927322817,"data":"[litert] int8-vs-float ctr_p4: max diff 4.09e-01\n"}
+,{"stream_name":"stdout","time":177.927326846,"data":"[litert] int8-vs-float ctr_p5: max diff 4.90e-01\n"}
+,{"stream_name":"stdout","time":177.927347702,"data":"[litert] INT8 vs float max output diff: 8.12e+01\n"}
+,{"stream_name":"stdout","time":177.927351641,"data":"[litert] wrote /kaggle/working/exports/tflite_info.json\n"}
+,{"stream_name":"stdout","time":177.927355295,"data":"[litert] DONE\n"}
+,{"stream_name":"stdout","time":180.07070017,"data":"[tflite] LiteRT INT8 conversion OK (no onnx2tf used)\n"}
+,{"stream_name":"stderr","time":180.602824578,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":180.602862421,"data":"I0000 00:00:1795389068.907932     239 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":180.805484912,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":180.805520927,"data":"I0000 00:00:1795389068.907932     239 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":180.805527304,"data":"\n"}
+,{"stream_name":"stderr","time":180.805531322,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":180.805535675,"data":"I0000 00:00:1795389068.907932     239 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":183.558902085,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":183.558939746,"data":"I0000 00:00:1795389071.864062     239 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":183.762110706,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":183.762147596,"data":"I0000 00:00:1795389071.864062     239 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":183.762151838,"data":"\n"}
+,{"stream_name":"stderr","time":183.762154708,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":183.762157484,"data":"I0000 00:00:1795389071.864062     239 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":185.717286093,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in\n"}
+,{"stream_name":"stderr","time":185.717350631,"data":"    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.\n"}
+,{"stream_name":"stderr","time":185.717357484,"data":"    See the [migration guide](https://ai.google.dev/edge/litert/migration)\n"}
+,{"stream_name":"stderr","time":185.7173628,"data":"    for details.\n"}
+,{"stream_name":"stderr","time":185.71736745,"data":"    \n"}
+,{"stream_name":"stderr","time":185.717371691,"data":"  warnings.warn(_INTERPRETER_DELETION_WARNING)\n"}
+,{"stream_name":"stderr","time":185.719054521,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stderr","time":185.920508135,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in\n"}
+,{"stream_name":"stderr","time":185.920545064,"data":"    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.\n"}
+,{"stream_name":"stderr","time":185.920589358,"data":"    See the [migration guide](https://ai.google.dev/edge/litert/migration)\n"}
+,{"stream_name":"stderr","time":185.920595426,"data":"    for details.\n"}
+,{"stream_name":"stderr","time":185.92060018,"data":"    \n"}
+,{"stream_name":"stderr","time":185.920604503,"data":"  warnings.warn(_INTERPRETER_DELETION_WARNING)\n"}
+,{"stream_name":"stderr","time":185.920609009,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stderr","time":185.920613022,"data":"\n"}
+,{"stream_name":"stderr","time":185.920616929,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in\n"}
+,{"stream_name":"stderr","time":185.920621377,"data":"    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.\n"}
+,{"stream_name":"stderr","time":185.920625389,"data":"    See the [migration guide](https://ai.google.dev/edge/litert/migration)\n"}
+,{"stream_name":"stderr","time":185.920645437,"data":"    for details.\n"}
+,{"stream_name":"stderr","time":185.920648536,"data":"    \n"}
+,{"stream_name":"stderr","time":185.920651145,"data":"  warnings.warn(_INTERPRETER_DELETION_WARNING)\n"}
+,{"stream_name":"stderr","time":185.920653838,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stdout","time":185.996123273,"data":"[verify] tflite size: 4296976 bytes (4.30 MB)\n"}
+,{"stream_name":"stdout","time":185.996151884,"data":"[verify] input: serving_default_args_0 [  1   3 384 384] \u003cclass 'numpy.int8'\u003e\n"}
+,{"stream_name":"stdout","time":185.996172822,"data":"[verify] 9 outputs, dtypes [\"\u003cclass 'numpy.int8'\u003e\"]\n"}
+,{"stream_name":"stdout","time":185.996177985,"data":"[verify] invoke OK; first output range: 32..42, dtype int8\n"}
+,{"stream_name":"stdout","time":185.996182186,"data":"[verify] wrote /kaggle/working/exports/tflite_info.json\n"}
+,{"stream_name":"stdout","time":185.99618663,"data":"[verify] TFLite verified: loads + runs\n"}
+,{"stream_name":"stdout","time":186.199278667,"data":"[verify] tflite size: 4296976 bytes (4.30 MB)\n"}
+,{"stream_name":"stdout","time":186.199308281,"data":"[verify] input: serving_default_args_0 [  1   3 384 384] \u003cclass 'numpy.int8'\u003e\n"}
+,{"stream_name":"stdout","time":186.19933102,"data":"[verify] 9 outputs, dtypes [\"\u003cclass 'numpy.int8'\u003e\"]\n"}
+,{"stream_name":"stdout","time":186.19933669,"data":"[verify] invoke OK; first output range: 32..42, dtype int8\n"}
+,{"stream_name":"stdout","time":186.199341667,"data":"[verify] wrote /kaggle/working/exports/tflite_info.json\n"}
+,{"stream_name":"stdout","time":186.199346135,"data":"[verify] TFLite verified: loads + runs\n"}
+,{"stream_name":"stderr","time":189.15350235,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":189.153540312,"data":"I0000 00:00:1795389077.458577     255 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":189.356750099,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":189.356809424,"data":"I0000 00:00:1795389077.458577     255 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":189.356817318,"data":"\n"}
+,{"stream_name":"stderr","time":189.356822032,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":189.356827005,"data":"I0000 00:00:1795389077.458577     255 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":192.048181555,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":192.048254535,"data":"I0000 00:00:1795389080.353243     255 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":192.250984072,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":192.251021208,"data":"I0000 00:00:1795389080.353243     255 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":192.25102678,"data":"\n"}
+,{"stream_name":"stderr","time":192.251055061,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":192.251060301,"data":"I0000 00:00:1795389080.353243     255 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":194.350370975,"data":"[tflite-coverage] 500 images, 9959 GT faces (limit=500)\n"}
+,{"stream_name":"stdout","time":194.554028393,"data":"[tflite-coverage] 500 images, 9959 GT faces (limit=500)\n"}
+,{"stream_name":"stderr","time":194.862459647,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in\n"}
+,{"stream_name":"stderr","time":194.862495754,"data":"    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.\n"}
+,{"stream_name":"stderr","time":194.862500408,"data":"    See the [migration guide](https://ai.google.dev/edge/litert/migration)\n"}
+,{"stream_name":"stderr","time":194.862505161,"data":"    for details.\n"}
+,{"stream_name":"stderr","time":194.862509119,"data":"    \n"}
+,{"stream_name":"stderr","time":194.862513205,"data":"  warnings.warn(_INTERPRETER_DELETION_WARNING)\n"}
+,{"stream_name":"stderr","time":194.863889058,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stdout","time":194.880403438,"data":"[export] loaded /kaggle/working/checkpoints/best.pt (epoch 47, with_embed=False)\n"}
+,{"stream_name":"stdout","time":194.880439786,"data":"[tflite-coverage] tflite input: serving_default_args_0 [  1   3 384 384] \u003cclass 'numpy.int8'\u003e\n"}
+,{"stream_name":"stderr","time":195.065372721,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in\n"}
+,{"stream_name":"stderr","time":195.065408143,"data":"    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.\n"}
+,{"stream_name":"stderr","time":195.065413429,"data":"    See the [migration guide](https://ai.google.dev/edge/litert/migration)\n"}
+,{"stream_name":"stderr","time":195.065418178,"data":"    for details.\n"}
+,{"stream_name":"stderr","time":195.065422421,"data":"    \n"}
+,{"stream_name":"stderr","time":195.065426673,"data":"  warnings.warn(_INTERPRETER_DELETION_WARNING)\n"}
+,{"stream_name":"stderr","time":195.065431058,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stderr","time":195.065435674,"data":"\n"}
+,{"stream_name":"stderr","time":195.065439954,"data":"/usr/local/lib/python3.13/dist-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in\n"}
+,{"stream_name":"stderr","time":195.065444953,"data":"    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.\n"}
+,{"stream_name":"stderr","time":195.065468573,"data":"    See the [migration guide](https://ai.google.dev/edge/litert/migration)\n"}
+,{"stream_name":"stderr","time":195.065473241,"data":"    for details.\n"}
+,{"stream_name":"stderr","time":195.065477448,"data":"    \n"}
+,{"stream_name":"stderr","time":195.065481578,"data":"  warnings.warn(_INTERPRETER_DELETION_WARNING)\n"}
+,{"stream_name":"stderr","time":195.065485912,"data":"INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n"}
+,{"stream_name":"stdout","time":195.08299466,"data":"[export] loaded /kaggle/working/checkpoints/best.pt (epoch 47, with_embed=False)\n"}
+,{"stream_name":"stdout","time":195.08304076,"data":"[tflite-coverage] tflite input: serving_default_args_0 [  1   3 384 384] \u003cclass 'numpy.int8'\u003e\n"}
+,{"stream_name":"stdout","time":195.120806982,"data":"[tflite-coverage] tflite out 7 -\u003e torch out 7 (max diff 2.90e-01)\n"}
+,{"stream_name":"stdout","time":195.120844837,"data":"[tflite-coverage] tflite out 8 -\u003e torch out 8 (max diff 3.69e-01)\n"}
+,{"stream_name":"stdout","time":195.120850463,"data":"[tflite-coverage] tflite out 2 -\u003e torch out 2 (max diff 1.02e+00)\n"}
+,{"stream_name":"stdout","time":195.120854699,"data":"[tflite-coverage] tflite out 6 -\u003e torch out 6 (max diff 1.11e+00)\n"}
+,{"stream_name":"stdout","time":195.120858823,"data":"[tflite-coverage] tflite out 1 -\u003e torch out 1 (max diff 1.57e+00)\n"}
+,{"stream_name":"stdout","time":195.120862909,"data":"[tflite-coverage] tflite out 0 -\u003e torch out 0 (max diff 2.85e+00)\n"}
+,{"stream_name":"stdout","time":195.120866876,"data":"[tflite-coverage] tflite out 4 -\u003e torch out 4 (max diff 3.81e+01)\n"}
+,{"stream_name":"stdout","time":195.120870921,"data":"[tflite-coverage] tflite out 3 -\u003e torch out 3 (max diff 5.24e+01)\n"}
+,{"stream_name":"stdout","time":195.120874884,"data":"[tflite-coverage] tflite out 5 -\u003e torch out 5 (max diff 6.81e+01)\n"}
+,{"stream_name":"stdout","time":195.120878986,"data":"[tflite-coverage] model: /kaggle/working/exports/faceblur-v4-int8.tflite, decoder: cls-only, thresholds [0.15, 0.25] (decode at 0.15), device cpu\n"}
+,{"stream_name":"stdout","time":195.323257457,"data":"[tflite-coverage] tflite out 7 -\u003e torch out 7 (max diff 2.90e-01)\n"}
+,{"stream_name":"stdout","time":195.323294458,"data":"[tflite-coverage] tflite out 8 -\u003e torch out 8 (max diff 3.69e-01)\n"}
+,{"stream_name":"stdout","time":195.32330018,"data":"[tflite-coverage] tflite out 2 -\u003e torch out 2 (max diff 1.02e+00)\n"}
+,{"stream_name":"stdout","time":195.3233046,"data":"[tflite-coverage] tflite out 6 -\u003e torch out 6 (max diff 1.11e+00)\n"}
+,{"stream_name":"stdout","time":195.323308779,"data":"[tflite-coverage] tflite out 1 -\u003e torch out 1 (max diff 1.57e+00)\n"}
+,{"stream_name":"stdout","time":195.323312742,"data":"[tflite-coverage] tflite out 0 -\u003e torch out 0 (max diff 2.85e+00)\n"}
+,{"stream_name":"stdout","time":195.32331872,"data":"[tflite-coverage] tflite out 4 -\u003e torch out 4 (max diff 3.81e+01)\n"}
+,{"stream_name":"stdout","time":195.323328637,"data":"[tflite-coverage] tflite out 3 -\u003e torch out 3 (max diff 5.24e+01)\n"}
+,{"stream_name":"stdout","time":195.323331964,"data":"[tflite-coverage] tflite out 5 -\u003e torch out 5 (max diff 6.81e+01)\n"}
+,{"stream_name":"stdout","time":195.323334886,"data":"[tflite-coverage] model: /kaggle/working/exports/faceblur-v4-int8.tflite, decoder: cls-only, thresholds [0.15, 0.25] (decode at 0.15), device cpu\n"}
+,{"stream_name":"stdout","time":221.002253403,"data":"[tflite-coverage] 100/500 images, 26s elapsed\n"}
+,{"stream_name":"stdout","time":221.218793998,"data":"[tflite-coverage] 100/500 images, 26s elapsed\n"}
+,{"stream_name":"stdout","time":246.953596612,"data":"[tflite-coverage] 200/500 images, 52s elapsed\n"}
+,{"stream_name":"stdout","time":247.157042742,"data":"[tflite-coverage] 200/500 images, 52s elapsed\n"}
+,{"stream_name":"stdout","time":276.057978538,"data":"[tflite-coverage] 300/500 images, 81s elapsed\n"}
+,{"stream_name":"stdout","time":276.267134117,"data":"[tflite-coverage] 300/500 images, 81s elapsed\n"}
+,{"stream_name":"stdout","time":305.286938361,"data":"[tflite-coverage] 400/500 images, 110s elapsed\n"}
+,{"stream_name":"stdout","time":305.489921162,"data":"[tflite-coverage] 400/500 images, 110s elapsed\n"}
+,{"stream_name":"stdout","time":334.184360626,"data":"[tflite-coverage] 500/500 images, 139s elapsed\n"}
+,{"stream_name":"stdout","time":334.185647706,"data":"{\n"}
+,{"stream_name":"stdout","time":334.185673581,"data":"  \"model\": \"INT8 TFLite (litert static_wi8_ai8)\",\n"}
+,{"stream_name":"stdout","time":334.185681012,"data":"  \"tflite\": \"/kaggle/working/exports/faceblur-v4-int8.tflite\",\n"}
+,{"stream_name":"stdout","time":334.185687468,"data":"  \"checkpoint\": \"/kaggle/working/checkpoints/best.pt\",\n"}
+,{"stream_name":"stdout","time":334.185693484,"data":"  \"coco\": \"/kaggle/input/datasets/zainislamicstudio/faceblur-widerface-val/annotations.json\",\n"}
+,{"stream_name":"stdout","time":334.185698941,"data":"  \"images_evaluated\": 500,\n"}
+,{"stream_name":"stdout","time":334.185704013,"data":"  \"images_missing\": 0,\n"}
+,{"stream_name":"stdout","time":334.185708978,"data":"  \"n_faces\": 9959,\n"}
+,{"stream_name":"stdout","time":334.185713863,"data":"  \"decoder\": \"cls-only\",\n"}
+,{"stream_name":"stdout","time":334.185718961,"data":"  \"threshold\": 0.15,\n"}
+,{"stream_name":"stdout","time":334.185723801,"data":"  \"thresholds_evaluated\": [\n"}
+,{"stream_name":"stdout","time":334.185728836,"data":"    0.15,\n"}
+,{"stream_name":"stdout","time":334.185733778,"data":"    0.25\n"}
+,{"stream_name":"stdout","time":334.185740529,"data":"  ],\n"}
+,{"stream_name":"stdout","time":334.1857508,"data":"  \"nms_thresh\": 0.5,\n"}
+,{"stream_name":"stdout","time":334.185772565,"data":"  \"img_size\": 384,\n"}
+,{"stream_name":"stdout","time":334.185778963,"data":"  \"coverage\": 0.9139471834521539,\n"}
+,{"stream_name":"stdout","time":334.185784999,"data":"  \"n_covered\": 9102,\n"}
+,{"stream_name":"stdout","time":334.185790721,"data":"  \"iou_gt_0.1_coverage\": 0.07530876594035546,\n"}
+,{"stream_name":"stdout","time":334.185796513,"data":"  \"n_iou_gt_0.1\": 750,\n"}
+,{"stream_name":"stdout","time":334.185801489,"data":"  \"mean_max_area_fraction\": 0.9130079630372004,\n"}
+,{"stream_name":"stdout","time":334.185806486,"data":"  \"images_with_no_predictions\": 3,\n"}
+,{"stream_name":"stdout","time":334.185811473,"data":"  \"mean_predictions_per_image\": 10.03,\n"}
+,{"stream_name":"stdout","time":334.18581649,"data":"  \"thresholds\": {\n"}
+,{"stream_name":"stdout","time":334.185821476,"data":"    \"0.15\": {\n"}
+,{"stream_name":"stdout","time":334.185826395,"data":"      \"coverage\": 0.9139471834521539,\n"}
+,{"stream_name":"stdout","time":334.185831409,"data":"      \"n_covered\": 9102,\n"}
+,{"stream_name":"stdout","time":334.185836609,"data":"      \"iou_gt_0.1_coverage\": 0.07530876594035546,\n"}
+,{"stream_name":"stdout","time":334.18584208,"data":"      \"n_iou_gt_0.1\": 750,\n"}
+,{"stream_name":"stdout","time":334.185846971,"data":"      \"mean_max_area_fraction\": 0.9130079630372004,\n"}
+,{"stream_name":"stdout","time":334.185869402,"data":"      \"images_with_no_predictions\": 3,\n"}
+,{"stream_name":"stdout","time":334.185893839,"data":"      \"mean_predictions_per_image\": 10.03\n"}
+,{"stream_name":"stdout","time":334.185898646,"data":"    },\n"}
+,{"stream_name":"stdout","time":334.185902379,"data":"    \"0.25\": {\n"}
+,{"stream_name":"stdout","time":334.185906341,"data":"      \"coverage\": 0.8279947785922281,\n"}
+,{"stream_name":"stdout","time":334.185910362,"data":"      \"n_covered\": 8246,\n"}
+,{"stream_name":"stdout","time":334.185914223,"data":"      \"iou_gt_0.1_coverage\": 0.048900492017270814,\n"}
+,{"stream_name":"stdout","time":334.185918296,"data":"      \"n_iou_gt_0.1\": 487,\n"}
+,{"stream_name":"stdout","time":334.185922282,"data":"      \"mean_max_area_fraction\": 0.8269906674003543,\n"}
+,{"stream_name":"stdout","time":334.185926192,"data":"      \"images_with_no_predictions\": 20,\n"}
+,{"stream_name":"stdout","time":334.185930146,"data":"      \"mean_predictions_per_image\": 4.366\n"}
+,{"stream_name":"stdout","time":334.185934156,"data":"    }\n"}
+,{"stream_name":"stdout","time":334.185937908,"data":"  },\n"}
+,{"stream_name":"stdout","time":334.185941771,"data":"  \"seconds\": 139.1\n"}
+,{"stream_name":"stdout","time":334.185952758,"data":"}\n"}
+,{"stream_name":"stderr","time":334.186575489,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":334.18715998,"data":"  File \"/kaggle/working/eval_coverage_tflite.py\", line 377, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":334.187171931,"data":"    main()\n"}
+,{"stream_name":"stderr","time":334.187176215,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":334.187180012,"data":"  File \"/kaggle/working/eval_coverage_tflite.py\", line 370, in main\n"}
+,{"stream_name":"stderr","time":334.187184331,"data":"    with open(args.output, \"w\") as f:\n"}
+,{"stream_name":"stderr","time":334.187189254,"data":"         ~~~~^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":334.187193924,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/working/results/coverage_tflite_500.json'\n"}
+,{"stream_name":"stdout","time":334.391048352,"data":"[tflite-coverage] 500/500 images, 139s elapsed\n"}
+,{"stream_name":"stdout","time":334.39108433,"data":"{\n"}
+,{"stream_name":"stdout","time":334.391090025,"data":"  \"model\": \"INT8 TFLite (litert static_wi8_ai8)\",\n"}
+,{"stream_name":"stdout","time":334.391094257,"data":"  \"tflite\": \"/kaggle/working/exports/faceblur-v4-int8.tflite\",\n"}
+,{"stream_name":"stdout","time":334.391099192,"data":"  \"checkpoint\": \"/kaggle/working/checkpoints/best.pt\",\n"}
+,{"stream_name":"stdout","time":334.391103992,"data":"  \"coco\": \"/kaggle/input/datasets/zainislamicstudio/faceblur-widerface-val/annotations.json\",\n"}
+,{"stream_name":"stdout","time":334.391108703,"data":"  \"images_evaluated\": 500,\n"}
+,{"stream_name":"stdout","time":334.391113087,"data":"  \"images_missing\": 0,\n"}
+,{"stream_name":"stdout","time":334.391117448,"data":"  \"n_faces\": 9959,\n"}
+,{"stream_name":"stdout","time":334.391121622,"data":"  \"decoder\": \"cls-only\",\n"}
+,{"stream_name":"stdout","time":334.391125771,"data":"  \"threshold\": 0.15,\n"}
+,{"stream_name":"stdout","time":334.391129889,"data":"  \"thresholds_evaluated\": [\n"}
+,{"stream_name":"stdout","time":334.391133986,"data":"    0.15,\n"}
+,{"stream_name":"stdout","time":334.391138765,"data":"    0.25\n"}
+,{"stream_name":"stdout","time":334.391142656,"data":"  ],\n"}
+,{"stream_name":"stdout","time":334.391146514,"data":"  \"nms_thresh\": 0.5,\n"}
+,{"stream_name":"stdout","time":334.391150337,"data":"  \"img_size\": 384,\n"}
+,{"stream_name":"stdout","time":334.391165545,"data":"  \"coverage\": 0.9139471834521539,\n"}
+,{"stream_name":"stdout","time":334.391170001,"data":"  \"n_covered\": 9102,\n"}
+,{"stream_name":"stdout","time":334.391174141,"data":"  \"iou_gt_0.1_coverage\": 0.07530876594035546,\n"}
+,{"stream_name":"stdout","time":334.39117813,"data":"  \"n_iou_gt_0.1\": 750,\n"}
+,{"stream_name":"stdout","time":334.391182214,"data":"  \"mean_max_area_fraction\": 0.9130079630372004,\n"}
+,{"stream_name":"stdout","time":334.391187107,"data":"  \"images_with_no_predictions\": 3,\n"}
+,{"stream_name":"stdout","time":334.391191491,"data":"  \"mean_predictions_per_image\": 10.03,\n"}
+,{"stream_name":"stdout","time":334.391195629,"data":"  \"thresholds\": {\n"}
+,{"stream_name":"stdout","time":334.391218675,"data":"    \"0.15\": {\n"}
+,{"stream_name":"stdout","time":334.391226175,"data":"      \"coverage\": 0.9139471834521539,\n"}
+,{"stream_name":"stdout","time":334.391231104,"data":"      \"n_covered\": 9102,\n"}
+,{"stream_name":"stdout","time":334.391235966,"data":"      \"iou_gt_0.1_coverage\": 0.07530876594035546,\n"}
+,{"stream_name":"stdout","time":334.391240071,"data":"      \"n_iou_gt_0.1\": 750,\n"}
+,{"stream_name":"stdout","time":334.391244072,"data":"      \"mean_max_area_fraction\": 0.9130079630372004,\n"}
+,{"stream_name":"stdout","time":334.391248279,"data":"      \"images_with_no_predictions\": 3,\n"}
+,{"stream_name":"stdout","time":334.391251883,"data":"      \"mean_predictions_per_image\": 10.03\n"}
+,{"stream_name":"stdout","time":334.39125563,"data":"    },\n"}
+,{"stream_name":"stdout","time":334.391259281,"data":"    \"0.25\": {\n"}
+,{"stream_name":"stdout","time":334.391263267,"data":"      \"coverage\": 0.8279947785922281,\n"}
+,{"stream_name":"stdout","time":334.391267232,"data":"      \"n_covered\": 8246,\n"}
+,{"stream_name":"stdout","time":334.391271195,"data":"      \"iou_gt_0.1_coverage\": 0.048900492017270814,\n"}
+,{"stream_name":"stdout","time":334.391275462,"data":"      \"n_iou_gt_0.1\": 487,\n"}
+,{"stream_name":"stdout","time":334.391279687,"data":"      \"mean_max_area_fraction\": 0.8269906674003543,\n"}
+,{"stream_name":"stdout","time":334.391283857,"data":"      \"images_with_no_predictions\": 20,\n"}
+,{"stream_name":"stdout","time":334.391287944,"data":"      \"mean_predictions_per_image\": 4.366\n"}
+,{"stream_name":"stdout","time":334.391292169,"data":"    }\n"}
+,{"stream_name":"stdout","time":334.391296196,"data":"  },\n"}
+,{"stream_name":"stdout","time":334.391299705,"data":"  \"seconds\": 139.1\n"}
+,{"stream_name":"stdout","time":334.391303742,"data":"}\n"}
+,{"stream_name":"stderr","time":334.392246558,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":334.392268529,"data":"  File \"/kaggle/working/eval_coverage_tflite.py\", line 377, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":334.392274324,"data":"    main()\n"}
+,{"stream_name":"stderr","time":334.392278197,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":334.392282018,"data":"  File \"/kaggle/working/eval_coverage_tflite.py\", line 370, in main\n"}
+,{"stream_name":"stderr","time":334.392286509,"data":"    with open(args.output, \"w\") as f:\n"}
+,{"stream_name":"stderr","time":334.392291055,"data":"         ~~~~^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":334.392295445,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/working/results/coverage_tflite_500.json'\n"}
+,{"stream_name":"stderr","time":334.392300193,"data":"\n"}
+,{"stream_name":"stderr","time":334.392304079,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":334.392307993,"data":"  File \"/kaggle/working/eval_coverage_tflite.py\", line 377, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":334.392322599,"data":"    main()\n"}
+,{"stream_name":"stderr","time":334.39233249,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":334.392335501,"data":"  File \"/kaggle/working/eval_coverage_tflite.py\", line 370, in main\n"}
+,{"stream_name":"stderr","time":334.392338377,"data":"    with open(args.output, \"w\") as f:\n"}
+,{"stream_name":"stderr","time":334.392341142,"data":"         ~~~~^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":334.392343784,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/working/results/coverage_tflite_500.json'\n"}
+,{"stream_name":"stderr","time":336.178141693,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":336.17883923,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":336.178860378,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":336.178866194,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":336.178870995,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":336.178875756,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":336.178879854,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":336.178883619,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":336.178887454,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":336.178891328,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":336.178895161,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":336.17889921,"data":"Exception encountered at \"In [6]\":\n"}
+,{"stream_name":"stderr","time":336.178903227,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":336.17890738,"data":"CalledProcessError                        Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":336.178911283,"data":"/tmp/ipykernel_16/1302623510.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":336.178915163,"data":"      1 import subprocess, sys\n"}
+,{"stream_name":"stderr","time":336.178919171,"data":"----\u003e 2 subprocess.run([sys.executable, \"eval_coverage_tflite.py\",\n"}
+,{"stream_name":"stderr","time":336.178923725,"data":"      3     \"--tflite\", \"/kaggle/working/exports/faceblur-v4-int8.tflite\",\n"}
+,{"stream_name":"stderr","time":336.178928849,"data":"      4     \"--checkpoint\", \"/kaggle/working/checkpoints/best.pt\",\n"}
+,{"stream_name":"stderr","time":336.178932897,"data":"      5     \"--coco\", os.path.join(val_root, \"annotations.json\"),\n"}
+,{"stream_name":"stderr","time":336.178937299,"data":"\n"}
+,{"stream_name":"stderr","time":336.178941289,"data":"/usr/lib/python3.13/subprocess.py in run(input, capture_output, timeout, check, *popenargs, **kwargs)\n"}
+,{"stream_name":"stderr","time":336.178945896,"data":"    576         retcode = process.poll()\n"}
+,{"stream_name":"stderr","time":336.178962803,"data":"    577         if check and retcode:\n"}
+,{"stream_name":"stderr","time":336.178966748,"data":"--\u003e 578             raise CalledProcessError(retcode, process.args,\n"}
+,{"stream_name":"stderr","time":336.178970903,"data":"    579                                      output=stdout, stderr=stderr)\n"}
+,{"stream_name":"stderr","time":336.178974869,"data":"    580     return CompletedProcess(process.args, retcode, stdout, stderr)\n"}
+,{"stream_name":"stderr","time":336.178978834,"data":"\n"}
+,{"stream_name":"stderr","time":336.178988238,"data":"CalledProcessError: Command '['/usr/bin/python3', 'eval_coverage_tflite.py', '--tflite', '/kaggle/working/exports/faceblur-v4-int8.tflite', '--checkpoint', '/kaggle/working/checkpoints/best.pt', '--coco', '/kaggle/input/datasets/zainislamicstudio/faceblur-widerface-val/annotations.json', '--images-dir', '/kaggle/input/datasets/zainislamicstudio/faceblur-widerface-val/images', '--threshold', '0.15,0.25', '--cls-only', '--limit', '500', '--out', '/kaggle/working/results/coverage_tflite_500.json']' returned non-zero exit status 1.\n"}
+,{"stream_name":"stderr","time":336.179003582,"data":"\n"}
+,{"stream_name":"stderr","time":338.89042667,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":338.890472137,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":339.057257242,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":339.057291117,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":339.985739654,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":340.08910412,"data":"[NbConvertApp] Writing 39713 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":343.229136917,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":343.871619546,"data":"[NbConvertApp] Writing 337334 bytes to __results__.html\n"}
+]

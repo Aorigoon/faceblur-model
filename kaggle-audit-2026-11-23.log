@@ -1,0 +1,164 @@
+Kaggle snapshot audit — face-blur — 2026-11-23 15:33:50 UTC
+Account: zainislamicstudio — READ-ONLY (list + files metadata only)
+
+===== datasets list --user zainislamicstudio --page 1 (exit=0) =====
+ref                                          title                                                     size  lastUpdated                 downloadCount  voteCount  usabilityRating  
+-------------------------------------------  --------------------------------------------------  ----------  --------------------------  -------------  ---------  ---------------  
+zainislamicstudio/ts1-train-py-xla           TS1 train.py (XLA port)                                  15040  2026-11-21 10:35:24.217000              5          0  0.125            
+zainislamicstudio/stt-v0-ckpt-s1             STT v0 checkpoint - session 1 last.pt (step 8000)    498917891  2026-11-14 01:08:31.653000              0          0  0.25             
+zainislamicstudio/stt-v0                     STT v0 - streaming multilingual transducer          4070763521  2026-11-13 12:00:20.273000              0          0  0.25             
+zainislamicstudio/stt-v0-ckpt-s2             STT v0 checkpoint - session 2 last.pt (step 16000)   498780220  2026-11-14 13:24:08.923000              0          0  0.25             
+zainislamicstudio/faceblur-v1-export         FaceBlur v1 export bundle                             39508855  2026-11-21 23:15:55.200000              0          0  0.375            
+zainislamicstudio/real-watermark-dataset     real-watermark-dataset                                76368560  2026-11-20 19:15:06.463000              0          0  0.25             
+zainislamicstudio/checkpoint-v17             checkpoint-v17                                       248433429  2026-11-21 01:39:58.507000              0          0  0.375            
+zainislamicstudio/checkpoint-v19             checkpoint-v19                                       248882823  2026-11-21 08:31:54.390000              0          0  0.375            
+zainislamicstudio/watermark-templates        watermark-templates                                     156156  2026-11-21 06:02:28.710000              0          0  0.25             
+zainislamicstudio/faceblur-widerface-val     FaceBlur WIDER FACE val (eval-only)                  363450551  2026-11-21 11:45:07.563000              3          0  0.25             
+zainislamicstudio/faceblur-vlog-test         FaceBlur Vlog Test Set (eval-only)                   400486427  2026-11-21 11:42:12.563000              6          0  0.25             
+zainislamicstudio/ts1-run5-labeled           TS1 run5 labeled pool                               4353424875  2026-11-21 11:06:27.787000              0          0  0.25             
+zainislamicstudio/real-watermark-dataset-v3  real-watermark-dataset-v3                             80207600  2026-11-21 13:51:05.900000              0          0  0.25             
+zainislamicstudio/ts1-run5-data              TS1 run-5 merged training data                      5371960655  2026-11-21 17:13:32.260000              0          0  0.25             
+zainislamicstudio/ts1-run5-teacher-labels    TS1 run-5 teacher labels (filtered)                     797827  2026-11-21 13:27:07.200000              0          0  0.25             
+zainislamicstudio/checkpoint-v20             checkpoint-v20                                       248832201  2026-11-21 13:25:31.063000              0          0  0.375            
+zainislamicstudio/faceblur-oid-face-train    FaceBlur OID V7 Human Face Train                    2246490961  2026-11-21 14:20:16.943000              1          0  0.25             
+zainislamicstudio/ts1-run5-raw-frames        TS1 run5 raw frames                                  496926301  2026-11-21 10:34:51.037000              0          0  0.25             
+zainislamicstudio/ts1-run2                   TS1 run 2 backup (Kaggle T4, 25 epochs)              408317718  2026-11-18 15:44:24.950000              0          0  0.25             
+zainislamicstudio/ts1-run3-ckpt              TS1 run 3 checkpoints (512 input, 14 epochs)         231562814  2026-11-18 15:37:23.953000              0          0  0.25             
+page 1 data rows: 20
+
+===== datasets list --user zainislamicstudio --page 2 (exit=0) =====
+ref                                          title                                            size  lastUpdated                 downloadCount  voteCount  usabilityRating  
+-------------------------------------------  -----------------------------------------  ----------  --------------------------  -------------  ---------  ---------------  
+zainislamicstudio/ts1-run3-clips-dinner      TS1 run 3 dinner clips (13 mp4)             363622493  2026-11-18 20:03:28.120000              0          0  0.125            
+zainislamicstudio/ts1-run3-clips-supa        TS1 run 3 Supladoz clips A (0700-1700)     3384782444  2026-11-18 20:24:47.997000              0          0  0.125            
+zainislamicstudio/ts1-run3-data              TS1 run 3 data (merged COCO + extras)       629532017  2026-11-16 17:19:12.510000              1          0  0.25             
+zainislamicstudio/stt-v0-raw-ur              STT v0 raw Common Voice Urdu clips          707536498  2026-11-18 22:29:14.210000              0          0  0.11764706       
+zainislamicstudio/stt-v0-raw-fleurs-a        STT v0 raw FLEURS Urdu, part 1 of 2         646111345  2026-11-19 01:53:50.993000              0          0  0.125            
+zainislamicstudio/stt-v0-raw-ar-d            STT v0 raw Arabic clips, part 4 of 4        662758235  2026-11-19 01:46:30.510000              0          0  0.125            
+zainislamicstudio/stt-v0-raw-ar-c            STT v0 raw Arabic clips, part 3 of 4        755356448  2026-11-19 01:41:35.577000              0          0  0.125            
+zainislamicstudio/stt-v0-raw-misc-small      STT v0 raw MLS Spanish + logs + manifests   489107272  2026-11-19 02:10:36.743000              0          0  0.11764706       
+zainislamicstudio/stt-v0-raw-librispeech-b   STT v0 raw LibriSpeech, part 2 of 2         600788219  2026-11-19 02:07:25.747000              0          0  0.125            
+zainislamicstudio/stt-v0-raw-librispeech-a   STT v0 raw LibriSpeech, part 1 of 2         671304389  2026-11-19 02:02:18.297000              0          0  0.125            
+zainislamicstudio/stt-v0-raw-fleurs-b        STT v0 raw FLEURS Urdu, part 2 of 2         584868570  2026-11-19 01:57:51.107000              0          0  0.125            
+zainislamicstudio/real-watermark-dataset     real-watermark-dataset                       76368560  2026-11-20 19:15:06.463000              0          0  0.25             
+zainislamicstudio/checkpoint-v19             checkpoint-v19                              248882823  2026-11-21 08:31:54.390000              0          0  0.375            
+zainislamicstudio/checkpoint-v7              checkpoint_v7 for bg-removal v9             115616713  2026-11-19 18:05:24.663000              0          0  0.375            
+zainislamicstudio/logodet3k-crops            LogoDet-3K crops (1500) for bg-removal       29630312  2026-11-19 17:57:50.763000              0          0  0.25             
+zainislamicstudio/checkpoint-v17             checkpoint-v17                              248433429  2026-11-21 01:39:58.507000              0          0  0.375            
+zainislamicstudio/watermark-templates        watermark-templates                            156156  2026-11-21 06:02:28.710000              0          0  0.25             
+zainislamicstudio/real-watermark-dataset-v3  real-watermark-dataset-v3                    80207600  2026-11-21 13:51:05.900000              0          0  0.25             
+zainislamicstudio/faceblur-oid-face-train    FaceBlur OID V7 Human Face Train           2246490961  2026-11-21 14:20:16.943000              1          0  0.25             
+zainislamicstudio/ts1-run5-teacher-labels    TS1 run-5 teacher labels (filtered)            797827  2026-11-21 13:27:07.200000              0          0  0.25             
+page 2 data rows: 20
+
+===== datasets list --user zainislamicstudio --page 3 (exit=0) =====
+ref                                                title                                                  size  lastUpdated                 downloadCount  voteCount  usabilityRating  
+-------------------------------------------------  -----------------------------------------------  ----------  --------------------------  -------------  ---------  ---------------  
+zainislamicstudio/stt-v0-raw-ar-d                  STT v0 raw Arabic clips, part 4 of 4              662758235  2026-11-19 01:46:30.510000              0          0  0.125            
+zainislamicstudio/stt-v0-raw-ar-c                  STT v0 raw Arabic clips, part 3 of 4              755356448  2026-11-19 01:41:35.577000              0          0  0.125            
+zainislamicstudio/stt-v0-raw-ar-b                  STT v0 raw Arabic clips, part 2 of 4              755252232  2026-11-19 01:34:07.617000              0          0  0.125            
+zainislamicstudio/stt-v0-raw-ar-a                  STT v0 raw Arabic clips, part 1 of 4              773475994  2026-11-19 01:26:48.950000              0          0  0.125            
+zainislamicstudio/stt-v0-raw-ur                    STT v0 raw Common Voice Urdu clips                707536498  2026-11-18 22:29:14.210000              0          0  0.11764706       
+zainislamicstudio/checkpoint-v21                   checkpoint-v21                                    248768215  2026-11-22 04:13:09.267000              0          0  0.375            
+zainislamicstudio/ts1-train6-py                    TS1 train6.py (run 6, P2 level)                       17170  2026-11-22 07:49:49.937000              0          0  0.125            
+zainislamicstudio/faceblur-v2-ckpt                 FaceBlur v2 best checkpoint (resume for v3)        39462986  2026-11-22 07:21:24.283000              0          0  0.375            
+zainislamicstudio/faceblur-v2-export               FaceBlur v2 Export                                 57579513  2026-11-22 07:03:40.543000              1          0  0.375            
+zainislamicstudio/faceblur-v3-teacher-labels       FaceBlur V3 Teacher Labels                       2218007677  2026-11-22 09:26:04.390000              0          0  0.25             
+zainislamicstudio/faceblur-v3-data-additions       FaceBlur V3 Data Additions - MIAP OID Face       1128399287  2026-11-22 08:30:08.893000              1          0  0.25             
+zainislamicstudio/faceblur-v1-ckpt                 FaceBlur v1 best checkpoint (resume for v2)        39469193  2026-11-21 23:55:57.053000              0          0  0.375            
+zainislamicstudio/faceblur-code                    FaceBlur v1 training code (train.py + model.py)       54563  2026-11-22 22:58:01.027000              0          0  0.125            
+zainislamicstudio/faceblur-v4-ckpt                 FaceBlur v4 best checkpoint (ep47)                 39472817  2026-11-22 22:56:56.480000              0          0  0.375            
+zainislamicstudio/faceblur-v4-person-upper-labels  FaceBlur V4 Person Upper Labels                     9796907  2026-11-22 18:55:30.850000              1          0  0.25             
+zainislamicstudio/faceblur-v4-person-images        FaceBlur V4 Person Images - MIAP                 2288673787  2026-11-22 18:50:40.303000              1          0  0.25             
+zainislamicstudio/faceblur-v5-crowd-images         FaceBlur V5 Crowd Images (18,590 crowd-dense)    1374892862  2026-11-23 05:56:56.157000              1          0  0.125            
+zainislamicstudio/faceblur-v5-crowd-labels         FaceBlur V5 Crowd Labels (rule v2.0, head-only)     4998861  2026-11-23 05:38:52.417000              1          0  0.25             
+zainislamicstudio/faceblur-v5-crowd-candidates     FaceBlur V5 Crowd Candidates                         238311  2026-11-23 04:00:30.680000              0          0  0.25             
+zainislamicstudio/faceblur-v5-ckpt                 FaceBlur v5 best checkpoint (ep55)                 39452897  2026-11-23 11:36:00.737000              0          0  0.375            
+page 3 data rows: 20
+
+===== datasets list --user zainislamicstudio --page 4 (exit=0) =====
+No datasets found
+page 4 data rows: 0
+
+===== datasets metadata faceblur-code (version probe) (exit=0) =====
+Downloaded metadata to /home/hatch/dataset-metadata.json
+
+===== datasets files zainislamicstudio/faceblur-oid-face-train -v (exit=0) =====
+name,size,creationDate
+README.md,2039,2026-11-21 14:20:19.142000
+annotations.json,28320459,2026-11-21 14:20:19.452000
+image_list.txt,680000,2026-11-21 14:20:19.142000
+images.zip.part00,451098553,2026-11-21 14:20:24.945000
+images.zip.part01,451098553,2026-11-21 14:20:27.258000
+images.zip.part02,451098552,2026-11-21 14:20:26.878000
+images.zip.part03,451098552,2026-11-21 14:20:24.859000
+images.zip.part04,451098552,2026-11-21 14:20:28.696000
+stats.json,323,2026-11-21 14:20:19.113000
+zip_stats.json,151,2026-11-21 14:20:19.113000
+
+===== datasets files zainislamicstudio/faceblur-widerface-val -v (exit=0) =====
+Next Page Token = CfDJ8DXPm6Y-hepMoQLWDOQfJckbewksPe1zLpuuiX2TH4VxN9eKMIdy0lgGOgW-tPRzXYSLCftkf7e7WUqsqghs_9IcnoHpvYoNzGlPMFXcKmMw5KIIkqGAw3kPFu8cOvIZ2OAYt1EM76ydO8JMeiYSsy4AuikzHLh04yOSEW6ADqZDtPSZ
+name,size,creationDate
+README.md,1016,2026-11-21 11:45:08.696000
+annotations.json,4852993,2026-11-21 11:45:09.046000
+images/0--Parade/0_Parade_Parade_0_102.jpg,185291,2026-11-21 11:45:11.643000
+images/0--Parade/0_Parade_Parade_0_12.jpg,180405,2026-11-21 11:45:11.649000
+images/0--Parade/0_Parade_Parade_0_120.jpg,156171,2026-11-21 11:45:11.727000
+images/0--Parade/0_Parade_Parade_0_125.jpg,157927,2026-11-21 11:45:11.691000
+images/0--Parade/0_Parade_Parade_0_137.jpg,124449,2026-11-21 11:45:11.696000
+images/0--Parade/0_Parade_Parade_0_164.jpg,165330,2026-11-21 11:45:11.727000
+images/0--Parade/0_Parade_Parade_0_194.jpg,212475,2026-11-21 11:45:11.718000
+images/0--Parade/0_Parade_Parade_0_205.jpg,144355,2026-11-21 11:45:11.727000
+images/0--Parade/0_Parade_Parade_0_218.jpg,155092,2026-11-21 11:45:11.697000
+images/0--Parade/0_Parade_Parade_0_239.jpg,122093,2026-11-21 11:45:11.707000
+images/0--Parade/0_Parade_Parade_0_246.jpg,144093,2026-11-21 11:45:11.723000
+images/0--Parade/0_Parade_Parade_0_247.jpg,110782,2026-11-21 11:45:11.727000
+images/0--Parade/0_Parade_Parade_0_266.jpg,122394,2026-11-21 11:45:11.697000
+images/0--Parade/0_Parade_Parade_0_275.jpg,208531,2026-11-21 11:45:11.723000
+images/0--Parade/0_Parade_Parade_0_286.jpg,115576,2026-11-21 11:45:11.707000
+images/0--Parade/0_Parade_Parade_0_288.jpg,102841,2026-11-21 11:45:11.691000
+images/0--Parade/0_Parade_Parade_0_29.jpg,122419,2026-11-21 11:45:11.827000
+images/0--Parade/0_Parade_Parade_0_317.jpg,97934,2026-11-21 11:45:11.728000
+
+===== datasets files zainislamicstudio/faceblur-vlog-test -v (exit=0) =====
+Next Page Token = CfDJ8DXPm6Y-hepMoQLWDOQfJcmhtDIaHhRwNf07zrS-Rn4CAkgv4hFW6wgu6_2veRkm37rUXEbJo2XmGD5pGi-RfxuZapl_BSqWypkNoQR00jHzPmA6pLNisdAoL7MFw2HcYmqL2ceLkEIpj9o1oW2woz8euJTJlV3sZN9-sg-Qfas
+name,size,creationDate
+README.md,1546,2026-11-21 11:42:14.122000
+clips/istanbul_istiklal.mp4,52036989,2026-11-21 11:42:19.424000
+clips/london_oxford.mp4,43602762,2026-11-21 11:42:18.752000
+clips/nyc_times_square.mp4,30392600,2026-11-21 11:42:17.846000
+clips/tokyo_shibuya.mp4,56781811,2026-11-21 11:42:17.964000
+frames_dense/nyc_times_square_0001.jpg,135882,2026-11-21 11:42:18.105000
+frames_dense/nyc_times_square_0002.jpg,137973,2026-11-21 11:42:18.112000
+frames_dense/nyc_times_square_0003.jpg,137403,2026-11-21 11:42:18.100000
+frames_dense/nyc_times_square_0004.jpg,141191,2026-11-21 11:42:18.104000
+frames_dense/nyc_times_square_0005.jpg,136569,2026-11-21 11:42:18.151000
+frames_dense/nyc_times_square_0006.jpg,139356,2026-11-21 11:42:18.176000
+frames_dense/nyc_times_square_0007.jpg,140852,2026-11-21 11:42:18.174000
+frames_dense/nyc_times_square_0008.jpg,137702,2026-11-21 11:42:18.165000
+frames_dense/nyc_times_square_0009.jpg,135826,2026-11-21 11:42:18.203000
+frames_dense/nyc_times_square_0010.jpg,137214,2026-11-21 11:42:18.186000
+frames_dense/nyc_times_square_0011.jpg,154626,2026-11-21 11:42:18.185000
+frames_dense/nyc_times_square_0012.jpg,147942,2026-11-21 11:42:18.171000
+frames_dense/nyc_times_square_0013.jpg,149114,2026-11-21 11:42:18.142000
+frames_dense/nyc_times_square_0014.jpg,153187,2026-11-21 11:42:18.198000
+frames_dense/nyc_times_square_0015.jpg,146796,2026-11-21 11:42:18.265000
+
+===== datasets files zainislamicstudio/faceblur-code -v (exit=0) =====
+name,size,creationDate
+eval_coverage.py,13600,2026-11-22 22:58:02.888000
+eval_coverage_tflite.py,15094,2026-11-22 22:58:02.902000
+eval_vlog.py,18397,2026-11-22 22:58:02.910000
+export.py,11477,2026-11-22 22:58:03.111000
+model.py,10223,2026-11-22 22:58:03.092000
+test_tracker.py,9678,2026-11-22 22:58:03.086000
+tflite_litert.py,9429,2026-11-22 22:58:03.099000
+tracker.py,22304,2026-11-22 22:58:03.028000
+train.py,46899,2026-11-22 22:58:03.133000
+verify_tflite.py,2593,2026-11-22 22:58:03.019000
+
+===== datasets files zainislamicstudio/faceblur-v1-ckpt -v (exit=1) =====
+429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/datasets.DatasetApiService/ListDatasetFiles
+
+You have been rate limited. Wait a little while before retrying.
+!!! HTTP 429 DETECTED (nonzero exit + 429 text) — STOPPING ALL KAGGLE CALLS !!!

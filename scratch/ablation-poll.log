@@ -1,0 +1,16 @@
+POLL-START 00:04:17 UTC
+00:04:19 A KernelWorkerStatus.RUNNING
+00:08:20 A KernelWorkerStatus.RUNNING
+00:12:22 A KernelWorkerStatus.COMPLETE
+00:12:22 A terminal: KernelWorkerStatus.COMPLETE — pushing B
+409 Client Error: Conflict for url: https://api.kaggle.com/v1/kernels.KernelsApiService/SaveKernel
+Your kernel title does not resolve to the specified id. This may result in surprising behavior. We suggest making your title something that resolves to the specified id. See https://en.wikipedia.org/wiki/Clean_URL#Slug for more information on how slugs are determined.
+00:12:24 B slug: 
+00:12:24 B UNKNOWN
+POLL-B-START 00:24:49 UTC
+00:24:50 B KernelWorkerStatus.RUNNING
+00:28:52 B KernelWorkerStatus.RUNNING
+00:32:54 B KernelWorkerStatus.RUNNING
+00:36:55 B KernelWorkerStatus.RUNNING
+00:40:57 B KernelWorkerStatus.COMPLETE
+POLL-B-DONE 00:40:57 UTC

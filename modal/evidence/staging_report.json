@@ -1,0 +1,13 @@
+{
+  "verified": true,
+  "train_images": 60000,
+  "train_boxes": 189395,
+  "oid_images": 40000,
+  "additions_images": 20000,
+  "wider_images": 3226,
+  "wider_boxes": 39112,
+  "vlog_clips": 4,
+  "additions_zip_md5": "6cc61278f1cc063d055d5d409a215b73",
+  "data_dir": "/data/data",
+  "note": "zip parts deleted after verification; annotations/stats kept under /data/datasets/"
+}

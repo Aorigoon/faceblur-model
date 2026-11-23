@@ -1,0 +1,60 @@
+[run] config: {
+  "data_dir": "../scratch/smoke-v2",
+  "ckpt_dir": "/tmp/fb-v2-smoke",
+  "demo_dir": "./demo",
+  "img_size": 256,
+  "num_classes": 1,
+  "train_subset": 32,
+  "val_subset": 16,
+  "batch_size": 1,
+  "epochs": 1,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "warmup_steps": 1000,
+  "num_workers": 0,
+  "seed": 42,
+  "resume": true,
+  "save_every": 2,
+  "embed": false,
+  "embed_weight": 1.0,
+  "arcface_s": 30.0,
+  "arcface_m": 0.5,
+  "score_thresh": 0.05,
+  "nms_thresh": 0.5,
+  "max_detections": 100,
+  "center_radius": 1.5,
+  "ctr_weight": 1.5,
+  "allow_cpu": true,
+  "device": "cpu"
+}
+[data] parsing ../scratch/smoke-v2/train.json ...
+[data] train: 32 images (277 faces)
+[data] parsing ../scratch/smoke-v2/val.json ...
+[data] val: 16 images (127 faces)
+[data] train batches/epoch: 32, val batches: 1
+[train] device=cpu (explicit).
+[model] parameters: 3,559,145 (3.56M) — random init, no pretrained weights; detection-only v1 (embedding head not built)
+[train] epochs 0..0, 32 steps/epoch, batch 1
+/home/hatch/workspace/faceblur-model/code/train.py:674: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=device.type == "cuda"):
+/home/hatch/workspace/faceblur-model/code/train.py:678: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=False):
+/home/hatch/workspace/faceblur-model/code/train.py:710: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  run_loss += float(loss)
+/home/hatch/workspace/faceblur-model/code/train.py:800: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=device.type == "cuda"):
+[eval] face mAP@0.5: 0.000  (16 images, 127 GT faces, 10s)
+[train] epoch 0 done in 0.3 min — loss 2.810 val mAP@0.5 0.000
+[train] saved checkpoint: /tmp/fb-v2-smoke/final.pt
+[train] DONE. best val mAP@0.5: 0.000
+[eval] face mAP@0.5: 0.000  (16 images, 127 GT faces, 4s)
+/home/hatch/workspace/faceblur-model/code/train.py:846: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=device.type == "cuda"):
+[demo] ./demo/demo_1.jpg — 100 detections
+[demo] ./demo/demo_2.jpg — 100 detections
+[demo] ./demo/demo_3.jpg — 100 detections
+[demo] ./demo/demo_4.jpg — 100 detections
+[demo] ./demo/demo_5.jpg — 100 detections
+[demo] ./demo/demo_6.jpg — 100 detections
+[run] ALL DONE — checkpoints in /tmp/fb-v2-smoke, demo frames in ./demo

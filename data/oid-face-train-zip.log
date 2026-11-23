@@ -1,0 +1,16 @@
+[{"stream_name":"stdout","time":1.339211913,"data":"[11:41:15] input dir: /kaggle/input/notebooks/zainislamicstudio/oid-human-face-train-prep/faceblur-oid-face-train\n"}
+,{"stream_name":"stdout","time":1.3750786289999999,"data":"[11:41:15] input stats: {'images': 40000, 'boxes': 125506, 'download_attempted': 40000, 'download_failed': 0, 'dropped_no_valid_box': 0, 'images_bytes': 2250830284, 'total_bytes': 2279150743, 'max_dim': 640, 'jpeg_quality': 85, 'target_images': 40000, 'seed': 42, 'face_label_mid': '/m/0dzct', 'elapsed_seconds': 710.3}\n"}
+,{"stream_name":"stdout","time":3.174677981,"data":"[11:41:17] images found: 40000\n"}
+,{"stream_name":"stdout","time":496.852806692,"data":"[11:49:31]   zipped 10000/40000 (496s)\n"}
+,{"stream_name":"stdout","time":990.546816082,"data":"[11:57:44]   zipped 20000/40000 (989s)\n"}
+,{"stream_name":"stdout","time":1498.600559311,"data":"[12:06:12]   zipped 30000/40000 (1498s)\n"}
+,{"stream_name":"stdout","time":2018.200069777,"data":"[12:14:52]   zipped 40000/40000 (2017s)\n"}
+,{"stream_name":"stdout","time":2021.308437579,"data":"[12:14:55] zip entries: 40000, testzip bad file: None\n"}
+,{"stream_name":"stdout","time":2021.308639647,"data":"[12:14:55] DONE: 40000 images in 2.26 GB zip, 2020s total\n"}
+,{"stream_name":"stderr","time":2024.580954575,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2024.580992607,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2024.973578882,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2024.973611438,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2027.016256064,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2028.411345925,"data":"[NbConvertApp] Writing 289639 bytes to __results__.html\n"}
+]

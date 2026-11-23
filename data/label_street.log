@@ -1,0 +1,17 @@
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0x75a6c0003320, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1022] Flatbuffer model initialized directly from incoming litert model.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+[07:59:13] teacher ready: BlazeFace full-range, conf>=0.3, mediapipe 1.2.3
+[07:59:13] frames to label: 4500
+WARNING: Logging before InitGoogle() is written to STDERR
+W0000 00:00:1795334353.382545   14372 inference_runner_litert.cc:1433] Input tensor memory is not aligned according to LiteRt's memory alignment requirements. Reallocating memory and copying data.
+[07:59:31]   labeled 1000/4500 kept=756 boxes=1954 zero-drop=244 (22s)
+INFO: [accelerator_registry.cc:43] DestroyAccelerator: ptr=0x75a6c0003320, name=CpuAccelerator
+[08:00:36] DONE: 3067/4500 frames kept, 7577 boxes, zero-drop 1433, 87s
+[08:00:36]   bangkok_night: 668/900 kept, 1594 boxes
+[08:00:36]   hongkong_kowloon: 717/900 kept, 1990 boxes
+[08:00:36]   mumbai_evening: 687/900 kept, 1547 boxes
+[08:00:36]   paris_summer: 424/900 kept, 1122 boxes
+[08:00:36]   seoul_myeongdong: 571/900 kept, 1324 boxes

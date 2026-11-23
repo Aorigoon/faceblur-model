@@ -1,0 +1,27 @@
+[07:43:12] == seoul_myeongdong (K-Wmbnw_7AM) ==
+[07:43:18]   title: Spring Crowds in Myeongdong Street, Seoul 🇰🇷 | Walking Tour Korea 4K HDR | uploader: Seoul Walker | duration: 4826s | license: None
+[07:43:18]   segment already present and valid, reusing
+[07:43:18]   segment: 300.0s, 1280x720, 60.00 fps, 128 MB
+[07:44:24]   frames: 900
+[07:44:24] == paris_summer (DgmktUJDi_E) ==
+[07:44:33]   title: 🇫🇷 Paris Summer Walk |  32°C ☀️ | Crowded Streets | paris walk | 4K 60FPS | uploader: YANROW | duration: 3677s | license: None
+[07:44:33]   segment already present and valid, reusing
+[07:44:33]   segment: 300.0s, 1280x720, 59.94 fps, 128 MB
+[07:45:34]   frames: 900
+[07:45:34] == bangkok_night (GhAJUYwjkU8) ==
+[07:45:44]   title: Bangkok's CRAZIEST Night Markets - Chinatown Street Food Tour 4K | uploader: World Wanderings: 4K Walking Tours | duration: 6189s | license: None
+[07:48:25]   segment: 300.0s, 1280x720, 59.94 fps, 140 MB
+[07:49:34]   frames: 900
+[07:49:34] == hongkong_kowloon (2M7LCKBNpBo) ==
+[07:49:39]   yt-dlp meta attempt 1/6 failed, retrying in 30s
+[07:50:17]   title: HONG KONG 🇭🇰 The Chaos of Kowloon | 4K Walking Tour | uploader: Gimbal Walk TV | duration: 1786s | license: None
+[07:50:22]   yt-dlp -g attempt 1/6 failed, retrying in 30s
+[07:53:33]   segment: 300.0s, 1280x720, 60.00 fps, 128 MB
+[07:54:38]   frames: 900
+[07:54:38] == mumbai_evening (kWFagum6Y2Y) ==
+[07:54:47]   title: Mumbai India Walking Tour - Street Evening Rush [4K] | uploader: Life Ambience | duration: 3614s | license: None
+[07:54:51]   yt-dlp -g attempt 1/6 failed, retrying in 30s
+[07:58:00]   segment: 300.0s, 1280x720, 50.00 fps, 127 MB
+[07:59:02]   frames: 900
+[07:59:02] DONE: 4500 frames, 0.224 GB in 951s
+[07:59:02] output dir: /home/hatch/workspace/faceblur-model/data/_staging/street

@@ -1,0 +1,21 @@
+[frames] london_oxford t=19s frame 1138: 177 blur boxes -> /home/hatch/workspace/faceblur-model/scratch/../eval/vlog_tflite_v5/demo-frames/london_oxford_t19s_after.jpg (7.1s)
+[frames] tokyo_shibuya t=20s frame 1200: 224 blur boxes -> /home/hatch/workspace/faceblur-model/scratch/../eval/vlog_tflite_v5/demo-frames/tokyo_shibuya_t20s_after.jpg (15.1s)
+[frames] istanbul_istiklal t=20s frame 1000: 85 blur boxes -> /home/hatch/workspace/faceblur-model/scratch/../eval/vlog_tflite_v5/demo-frames/istanbul_istiklal_t20s_after.jpg (2.0s)
+[frames] nyc_times_square t=19s frame 569: 49 blur boxes -> /home/hatch/workspace/faceblur-model/scratch/../eval/vlog_tflite_v5/demo-frames/nyc_times_square_t19s_after.jpg (2.1s)
+[frames] vlogger_saopaulo t=5s frame 125: 58 blur boxes -> /home/hatch/workspace/faceblur-model/scratch/../eval/vlog_tflite_v5/demo-frames/vlogger_saopaulo_t5s_after.jpg (1.2s)
+[frames] vlogger_saopaulo t=20s frame 500: 36 blur boxes -> /home/hatch/workspace/faceblur-model/scratch/../eval/vlog_tflite_v5/demo-frames/vlogger_saopaulo_t20s_after.jpg (2.2s)
+[frames] vlogger_saopaulo t=35s frame 875: 37 blur boxes -> /home/hatch/workspace/faceblur-model/scratch/../eval/vlog_tflite_v5/demo-frames/vlogger_saopaulo_t35s_after.jpg (1.9s)
+[clip] london_oxford: extracting first 599 frames (1280x720 @ 59.94fps)...
+[clip] london_oxford: extracted in 8.1s
+[clip] london_oxford: blurred 150/599 frames (29.4s)
+[clip] london_oxford: blurred 300/599 frames (70.2s)
+[clip] london_oxford: blurred 450/599 frames (121.1s)
+[clip] london_oxford: all frames blurred in 175.8s, mean 102.3 boxes/frame
+[clip] london_oxford: encoded in 33.3s -> /home/hatch/workspace/faceblur-model/scratch/../eval/vlog_tflite_v5/demo_clip_london_oxford_10s.mp4 (5264782 bytes)
+[clip] vlogger_saopaulo: extracting first 250 frames (1280x720 @ 25.00fps)...
+[clip] vlogger_saopaulo: extracted in 4.7s
+[clip] vlogger_saopaulo: blurred 150/250 frames (35.3s)
+[clip] vlogger_saopaulo: all frames blurred in 56.5s, mean 73.0 boxes/frame
+[clip] vlogger_saopaulo: encoded in 17.6s -> /home/hatch/workspace/faceblur-model/scratch/../eval/vlog_tflite_v5/demo_clip_vlogger_saopaulo_10s.mp4 (4828530 bytes)
+[clip] scratch frames cleaned up
+DONE in 328.2s

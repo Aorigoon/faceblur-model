@@ -1,0 +1,225 @@
+[{"stream_name":"stderr","time":8.656222545,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.656276847,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.656284528,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.656289362,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.420524234,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.420563568,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.420570055,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.420574502000001,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.108291694,"data":"torch 2.11.0+cpu cuda: False\r\n"}
+,{"stream_name":"stdout","time":15.458114459,"data":"cv2 4.14.0\r\n"}
+,{"stream_name":"stdout","time":15.57358774,"data":"/dev/loop2       20G  140K   20G   1% /kaggle/working\r\n"}
+,{"stream_name":"stdout","time":15.692271259,"data":"=== input tree ===\r\n"}
+,{"stream_name":"stdout","time":15.692332011,"data":"/kaggle/input\r\n"}
+,{"stream_name":"stdout","time":15.692339165,"data":"/kaggle/input/datasets\r\n"}
+,{"stream_name":"stdout","time":15.692343608,"data":"/kaggle/input/datasets/zainislamicstudio\r\n"}
+,{"stream_name":"stdout","time":16.688854029,"data":"[setup] best.pt: 43050545 B (v4 ep47, verified)\n"}
+,{"stream_name":"stdout","time":16.68888402,"data":"copied model.py: 10223 B\n"}
+,{"stream_name":"stdout","time":16.688889814,"data":"copied train.py: 46899 B\n"}
+,{"stream_name":"stdout","time":16.894750913,"data":"copied tracker.py: 22304 B\n"}
+,{"stream_name":"stdout","time":16.894826089,"data":"copied eval_vlog.py: 18397 B\n"}
+,{"stream_name":"stdout","time":16.894834254,"data":"[setup] code v5 markers OK\n"}
+,{"stream_name":"stdout","time":16.894840161,"data":"[setup] vlog clips: ['istanbul_istiklal.mp4', 'london_oxford.mp4', 'nyc_times_square.mp4', 'tokyo_shibuya.mp4']\n"}
+,{"stream_name":"stdout","time":17.434964161,"data":"  istanbul_istiklal.mp4: 50.00 fps, 2250 frames (45.0s)\n"}
+,{"stream_name":"stdout","time":17.814325664,"data":"  london_oxford.mp4: 59.94 fps, 2697 frames (45.0s)\n"}
+,{"stream_name":"stdout","time":18.078499015,"data":"  nyc_times_square.mp4: 29.97 fps, 1348 frames (45.0s)\n"}
+,{"stream_name":"stdout","time":18.216707503,"data":"  tokyo_shibuya.mp4: 60.00 fps, 2700 frames (45.0s)\n"}
+,{"stream_name":"stdout","time":18.21674165,"data":"[setup] all mounts OK\n"}
+,{"stream_name":"stdout","time":20.027725114,"data":"[vlog] device: cpu\n"}
+,{"stream_name":"stdout","time":20.230503907,"data":"[vlog] device: cpu\n"}
+,{"stream_name":"stdout","time":20.281904502,"data":"[vlog] loaded /kaggle/working/checkpoints/best.pt (epoch 47)\n"}
+,{"stream_name":"stdout","time":20.283198989,"data":"[vlog] 4 clips in /kaggle/working/vlog_clips: ['istanbul_istiklal.mp4', 'london_oxford.mp4', 'nyc_times_square.mp4', 'tokyo_shibuya.mp4']\n"}
+,{"stream_name":"stdout","time":20.380226065,"data":"[vlog] istanbul_istiklal: 1280x720 @ 50.00 fps, 2250 frames, detect every 10 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":20.485238446,"data":"[vlog] loaded /kaggle/working/checkpoints/best.pt (epoch 47)\n"}
+,{"stream_name":"stdout","time":20.485275415,"data":"[vlog] 4 clips in /kaggle/working/vlog_clips: ['istanbul_istiklal.mp4', 'london_oxford.mp4', 'nyc_times_square.mp4', 'tokyo_shibuya.mp4']\n"}
+,{"stream_name":"stdout","time":20.485298134,"data":"[vlog] istanbul_istiklal: 1280x720 @ 50.00 fps, 2250 frames, detect every 10 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":39.10712745,"data":"[vlog] istanbul_istiklal: 500/2250 frames, 1447 detections so far\n"}
+,{"stream_name":"stdout","time":39.310636645,"data":"[vlog] istanbul_istiklal: 500/2250 frames, 1447 detections so far\n"}
+,{"stream_name":"stdout","time":56.98902624,"data":"[vlog] istanbul_istiklal: 1000/2250 frames, 3177 detections so far\n"}
+,{"stream_name":"stdout","time":57.196062629,"data":"[vlog] istanbul_istiklal: 1000/2250 frames, 3177 detections so far\n"}
+,{"stream_name":"stdout","time":75.252506223,"data":"[vlog] istanbul_istiklal: 1500/2250 frames, 5218 detections so far\n"}
+,{"stream_name":"stdout","time":75.455515609,"data":"[vlog] istanbul_istiklal: 1500/2250 frames, 5218 detections so far\n"}
+,{"stream_name":"stdout","time":93.944029407,"data":"[vlog] istanbul_istiklal: 2000/2250 frames, 7378 detections so far\n"}
+,{"stream_name":"stdout","time":94.150876631,"data":"[vlog] istanbul_istiklal: 2000/2250 frames, 7378 detections so far\n"}
+,{"stream_name":"stdout","time":103.233466226,"data":"[vlog] istanbul_istiklal: 8557 detections, 578 tracks, 12 ID switches, flicker 31338/277388 frames (0.1130)\n"}
+,{"stream_name":"stdout","time":103.285855047,"data":"[vlog] london_oxford: 1280x720 @ 59.94 fps, 2697 frames, detect every 12 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":103.436565456,"data":"[vlog] istanbul_istiklal: 8557 detections, 578 tracks, 12 ID switches, flicker 31338/277388 frames (0.1130)\n"}
+,{"stream_name":"stdout","time":103.436612847,"data":"[vlog] london_oxford: 1280x720 @ 59.94 fps, 2697 frames, detect every 12 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":208.158970002,"data":"[vlog] london_oxford: 500/2697 frames, 1796 detections so far\n"}
+,{"stream_name":"stdout","time":208.365411543,"data":"[vlog] london_oxford: 500/2697 frames, 1796 detections so far\n"}
+,{"stream_name":"stdout","time":245.556465301,"data":"[vlog] london_oxford: 1000/2697 frames, 4030 detections so far\n"}
+,{"stream_name":"stdout","time":245.76441231,"data":"[vlog] london_oxford: 1000/2697 frames, 4030 detections so far\n"}
+,{"stream_name":"stdout","time":261.762412294,"data":"[vlog] london_oxford: 1500/2697 frames, 6130 detections so far\n"}
+,{"stream_name":"stdout","time":261.966424025,"data":"[vlog] london_oxford: 1500/2697 frames, 6130 detections so far\n"}
+,{"stream_name":"stdout","time":277.596248089,"data":"[vlog] london_oxford: 2000/2697 frames, 8071 detections so far\n"}
+,{"stream_name":"stdout","time":277.803787336,"data":"[vlog] london_oxford: 2000/2697 frames, 8071 detections so far\n"}
+,{"stream_name":"stdout","time":293.392668908,"data":"[vlog] london_oxford: 2500/2697 frames, 9586 detections so far\n"}
+,{"stream_name":"stdout","time":293.596335438,"data":"[vlog] london_oxford: 2500/2697 frames, 9586 detections so far\n"}
+,{"stream_name":"stdout","time":299.155772281,"data":"[vlog] demo clip written: /kaggle/working/vlog_eval_015/demo_clip_london_oxford_10s.mp4\n"}
+,{"stream_name":"stdout","time":299.358328575,"data":"[vlog] demo clip written: /kaggle/working/vlog_eval_015/demo_clip_london_oxford_10s.mp4\n"}
+,{"stream_name":"stdout","time":299.470847448,"data":"[vlog] london_oxford: 10172 detections, 561 tracks, 11 ID switches, flicker 42828/412341 frames (0.1039)\n"}
+,{"stream_name":"stdout","time":299.543723584,"data":"[vlog] nyc_times_square: 1280x720 @ 29.97 fps, 1348 frames, detect every 6 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":299.674464749,"data":"[vlog] london_oxford: 10172 detections, 561 tracks, 11 ID switches, flicker 42828/412341 frames (0.1039)\n"}
+,{"stream_name":"stdout","time":299.674525334,"data":"[vlog] nyc_times_square: 1280x720 @ 29.97 fps, 1348 frames, detect every 6 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":328.000219166,"data":"[vlog] nyc_times_square: 500/1348 frames, 1785 detections so far\n"}
+,{"stream_name":"stdout","time":328.207853422,"data":"[vlog] nyc_times_square: 500/1348 frames, 1785 detections so far\n"}
+,{"stream_name":"stdout","time":355.752041863,"data":"[vlog] nyc_times_square: 1000/1348 frames, 3648 detections so far\n"}
+,{"stream_name":"stdout","time":355.955762215,"data":"[vlog] nyc_times_square: 1000/1348 frames, 3648 detections so far\n"}
+,{"stream_name":"stdout","time":376.287658673,"data":"[vlog] nyc_times_square: 5074 detections, 718 tracks, 6 ID switches, flicker 11538/100192 frames (0.1152)\n"}
+,{"stream_name":"stdout","time":376.326892882,"data":"[vlog] tokyo_shibuya: 1280x720 @ 60.00 fps, 2700 frames, detect every 12 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":376.496613685,"data":"[vlog] nyc_times_square: 5074 detections, 718 tracks, 6 ID switches, flicker 11538/100192 frames (0.1152)\n"}
+,{"stream_name":"stdout","time":376.496655931,"data":"[vlog] tokyo_shibuya: 1280x720 @ 60.00 fps, 2700 frames, detect every 12 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":393.854973137,"data":"[vlog] tokyo_shibuya: 500/2700 frames, 3289 detections so far\n"}
+,{"stream_name":"stdout","time":394.058234732,"data":"[vlog] tokyo_shibuya: 500/2700 frames, 3289 detections so far\n"}
+,{"stream_name":"stdout","time":411.176141691,"data":"[vlog] tokyo_shibuya: 1000/2700 frames, 6745 detections so far\n"}
+,{"stream_name":"stdout","time":411.385085079,"data":"[vlog] tokyo_shibuya: 1000/2700 frames, 6745 detections so far\n"}
+,{"stream_name":"stdout","time":429.02992417,"data":"[vlog] tokyo_shibuya: 1500/2700 frames, 10102 detections so far\n"}
+,{"stream_name":"stdout","time":429.234046335,"data":"[vlog] tokyo_shibuya: 1500/2700 frames, 10102 detections so far\n"}
+,{"stream_name":"stdout","time":447.180944589,"data":"[vlog] tokyo_shibuya: 2000/2700 frames, 13539 detections so far\n"}
+,{"stream_name":"stdout","time":447.389737331,"data":"[vlog] tokyo_shibuya: 2000/2700 frames, 13539 detections so far\n"}
+,{"stream_name":"stdout","time":465.61689407,"data":"[vlog] tokyo_shibuya: 2500/2700 frames, 17068 detections so far\n"}
+,{"stream_name":"stdout","time":465.820923473,"data":"[vlog] tokyo_shibuya: 2500/2700 frames, 17068 detections so far\n"}
+,{"stream_name":"stdout","time":473.252394158,"data":"[vlog] tokyo_shibuya: 18606 detections, 929 tracks, 17 ID switches, flicker 58423/603641 frames (0.0968)\n"}
+,{"stream_name":"stdout","time":473.344444221,"data":"[vlog] wrote /kaggle/working/vlog_eval_015/vlog_eval.json\n"}
+,{"stream_name":"stdout","time":473.344476543,"data":"{\n"}
+,{"stream_name":"stdout","time":473.344482847,"data":"  \"n_detections\": 42409,\n"}
+,{"stream_name":"stdout","time":473.344488852,"data":"  \"dropped_oversize\": 260,\n"}
+,{"stream_name":"stdout","time":473.344501611,"data":"  \"tracks_formed\": 2786,\n"}
+,{"stream_name":"stdout","time":473.344505347,"data":"  \"id_switches\": 46,\n"}
+,{"stream_name":"stdout","time":473.344508757,"data":"  \"flicker_frames\": 144127,\n"}
+,{"stream_name":"stdout","time":473.344512577,"data":"  \"total_visible_frames\": 1393562,\n"}
+,{"stream_name":"stdout","time":473.344516346,"data":"  \"flicker_rate\": 0.10342345729863472,\n"}
+,{"stream_name":"stdout","time":473.344519697,"data":"  \"any_face_visible_unblurred\": true,\n"}
+,{"stream_name":"stdout","time":473.344523157,"data":"  \"clips_with_visible_face\": 4\n"}
+,{"stream_name":"stdout","time":473.344536717,"data":"}\n"}
+,{"stream_name":"stdout","time":473.455290203,"data":"[vlog] tokyo_shibuya: 18606 detections, 929 tracks, 17 ID switches, flicker 58423/603641 frames (0.0968)\n"}
+,{"stream_name":"stdout","time":473.455329102,"data":"[vlog] wrote /kaggle/working/vlog_eval_015/vlog_eval.json\n"}
+,{"stream_name":"stdout","time":473.455335386,"data":"{\n"}
+,{"stream_name":"stdout","time":473.455339494,"data":"  \"n_detections\": 42409,\n"}
+,{"stream_name":"stdout","time":473.45536793,"data":"  \"dropped_oversize\": 260,\n"}
+,{"stream_name":"stdout","time":473.455373256,"data":"  \"tracks_formed\": 2786,\n"}
+,{"stream_name":"stdout","time":473.455376054,"data":"  \"id_switches\": 46,\n"}
+,{"stream_name":"stdout","time":473.455378712,"data":"  \"flicker_frames\": 144127,\n"}
+,{"stream_name":"stdout","time":473.455381549,"data":"  \"total_visible_frames\": 1393562,\n"}
+,{"stream_name":"stdout","time":473.455384501,"data":"  \"flicker_rate\": 0.10342345729863472,\n"}
+,{"stream_name":"stdout","time":473.455387239,"data":"  \"any_face_visible_unblurred\": true,\n"}
+,{"stream_name":"stdout","time":473.455389955,"data":"  \"clips_with_visible_face\": 4\n"}
+,{"stream_name":"stdout","time":473.455392811,"data":"}\n"}
+,{"stream_name":"stdout","time":475.599160256,"data":"[vlog] device: cpu\n"}
+,{"stream_name":"stdout","time":475.780162713,"data":"[vlog] loaded /kaggle/working/checkpoints/best.pt (epoch 47)\n"}
+,{"stream_name":"stdout","time":475.781317241,"data":"[vlog] 4 clips in /kaggle/working/vlog_clips: ['istanbul_istiklal.mp4', 'london_oxford.mp4', 'nyc_times_square.mp4', 'tokyo_shibuya.mp4']\n"}
+,{"stream_name":"stdout","time":475.801814565,"data":"[vlog] device: cpu\n"}
+,{"stream_name":"stdout","time":475.801849102,"data":"[vlog] loaded /kaggle/working/checkpoints/best.pt (epoch 47)\n"}
+,{"stream_name":"stdout","time":475.801854456,"data":"[vlog] 4 clips in /kaggle/working/vlog_clips: ['istanbul_istiklal.mp4', 'london_oxford.mp4', 'nyc_times_square.mp4', 'tokyo_shibuya.mp4']\n"}
+,{"stream_name":"stdout","time":475.879554736,"data":"[vlog] istanbul_istiklal: 1280x720 @ 50.00 fps, 2250 frames, detect every 10 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":476.083554165,"data":"[vlog] istanbul_istiklal: 1280x720 @ 50.00 fps, 2250 frames, detect every 10 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":493.721179055,"data":"[vlog] istanbul_istiklal: 500/2250 frames, 496 detections so far\n"}
+,{"stream_name":"stdout","time":493.924632047,"data":"[vlog] istanbul_istiklal: 500/2250 frames, 496 detections so far\n"}
+,{"stream_name":"stdout","time":510.944763133,"data":"[vlog] istanbul_istiklal: 1000/2250 frames, 1137 detections so far\n"}
+,{"stream_name":"stdout","time":511.153602276,"data":"[vlog] istanbul_istiklal: 1000/2250 frames, 1137 detections so far\n"}
+,{"stream_name":"stdout","time":527.902753257,"data":"[vlog] istanbul_istiklal: 1500/2250 frames, 1913 detections so far\n"}
+,{"stream_name":"stdout","time":528.106456094,"data":"[vlog] istanbul_istiklal: 1500/2250 frames, 1913 detections so far\n"}
+,{"stream_name":"stdout","time":545.243952208,"data":"[vlog] istanbul_istiklal: 2000/2250 frames, 2694 detections so far\n"}
+,{"stream_name":"stdout","time":545.453192188,"data":"[vlog] istanbul_istiklal: 2000/2250 frames, 2694 detections so far\n"}
+,{"stream_name":"stdout","time":553.680673616,"data":"[vlog] istanbul_istiklal: 3181 detections, 256 tracks, 4 ID switches, flicker 10718/103946 frames (0.1031)\n"}
+,{"stream_name":"stdout","time":553.709779584,"data":"[vlog] london_oxford: 1280x720 @ 59.94 fps, 2697 frames, detect every 12 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":553.884585124,"data":"[vlog] istanbul_istiklal: 3181 detections, 256 tracks, 4 ID switches, flicker 10718/103946 frames (0.1031)\n"}
+,{"stream_name":"stdout","time":553.884688347,"data":"[vlog] london_oxford: 1280x720 @ 59.94 fps, 2697 frames, detect every 12 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":611.604574485,"data":"[vlog] london_oxford: 500/2697 frames, 805 detections so far\n"}
+,{"stream_name":"stdout","time":611.813819776,"data":"[vlog] london_oxford: 500/2697 frames, 805 detections so far\n"}
+,{"stream_name":"stdout","time":637.245460378,"data":"[vlog] london_oxford: 1000/2697 frames, 1778 detections so far\n"}
+,{"stream_name":"stdout","time":637.448549012,"data":"[vlog] london_oxford: 1000/2697 frames, 1778 detections so far\n"}
+,{"stream_name":"stdout","time":652.341592507,"data":"[vlog] london_oxford: 1500/2697 frames, 2823 detections so far\n"}
+,{"stream_name":"stdout","time":652.551465232,"data":"[vlog] london_oxford: 1500/2697 frames, 2823 detections so far\n"}
+,{"stream_name":"stdout","time":667.702390337,"data":"[vlog] london_oxford: 2000/2697 frames, 3675 detections so far\n"}
+,{"stream_name":"stdout","time":667.906878831,"data":"[vlog] london_oxford: 2000/2697 frames, 3675 detections so far\n"}
+,{"stream_name":"stdout","time":682.98418777,"data":"[vlog] london_oxford: 2500/2697 frames, 4392 detections so far\n"}
+,{"stream_name":"stdout","time":683.193429984,"data":"[vlog] london_oxford: 2500/2697 frames, 4392 detections so far\n"}
+,{"stream_name":"stdout","time":688.679825102,"data":"[vlog] demo clip written: /kaggle/working/vlog_eval_025/demo_clip_london_oxford_10s.mp4\n"}
+,{"stream_name":"stdout","time":688.808495509,"data":"[vlog] london_oxford: 4652 detections, 335 tracks, 8 ID switches, flicker 20472/179711 frames (0.1139)\n"}
+,{"stream_name":"stdout","time":688.856089466,"data":"[vlog] nyc_times_square: 1280x720 @ 29.97 fps, 1348 frames, detect every 6 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":688.883505435,"data":"[vlog] demo clip written: /kaggle/working/vlog_eval_025/demo_clip_london_oxford_10s.mp4\n"}
+,{"stream_name":"stdout","time":688.883545475,"data":"[vlog] london_oxford: 4652 detections, 335 tracks, 8 ID switches, flicker 20472/179711 frames (0.1139)\n"}
+,{"stream_name":"stdout","time":688.883552255,"data":"[vlog] nyc_times_square: 1280x720 @ 29.97 fps, 1348 frames, detect every 6 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":716.631958572,"data":"[vlog] nyc_times_square: 500/1348 frames, 520 detections so far\n"}
+,{"stream_name":"stdout","time":716.842155673,"data":"[vlog] nyc_times_square: 500/1348 frames, 520 detections so far\n"}
+,{"stream_name":"stdout","time":744.183111724,"data":"[vlog] nyc_times_square: 1000/1348 frames, 1172 detections so far\n"}
+,{"stream_name":"stdout","time":744.386727961,"data":"[vlog] nyc_times_square: 1000/1348 frames, 1172 detections so far\n"}
+,{"stream_name":"stdout","time":763.379227555,"data":"[vlog] nyc_times_square: 1747 detections, 287 tracks, 3 ID switches, flicker 3018/27893 frames (0.1082)\n"}
+,{"stream_name":"stdout","time":763.40877104,"data":"[vlog] tokyo_shibuya: 1280x720 @ 60.00 fps, 2700 frames, detect every 12 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":763.58955231,"data":"[vlog] nyc_times_square: 1747 detections, 287 tracks, 3 ID switches, flicker 3018/27893 frames (0.1082)\n"}
+,{"stream_name":"stdout","time":763.589591245,"data":"[vlog] tokyo_shibuya: 1280x720 @ 60.00 fps, 2700 frames, detect every 12 frames (5.00 fps)\n"}
+,{"stream_name":"stdout","time":779.506830897,"data":"[vlog] tokyo_shibuya: 500/2700 frames, 1568 detections so far\n"}
+,{"stream_name":"stdout","time":779.710587159,"data":"[vlog] tokyo_shibuya: 500/2700 frames, 1568 detections so far\n"}
+,{"stream_name":"stdout","time":794.842561329,"data":"[vlog] tokyo_shibuya: 1000/2700 frames, 3350 detections so far\n"}
+,{"stream_name":"stdout","time":795.053127336,"data":"[vlog] tokyo_shibuya: 1000/2700 frames, 3350 detections so far\n"}
+,{"stream_name":"stdout","time":810.092986267,"data":"[vlog] tokyo_shibuya: 1500/2700 frames, 4980 detections so far\n"}
+,{"stream_name":"stdout","time":810.297005567,"data":"[vlog] tokyo_shibuya: 1500/2700 frames, 4980 detections so far\n"}
+,{"stream_name":"stdout","time":826.042870994,"data":"[vlog] tokyo_shibuya: 2000/2700 frames, 6796 detections so far\n"}
+,{"stream_name":"stdout","time":826.251892082,"data":"[vlog] tokyo_shibuya: 2000/2700 frames, 6796 detections so far\n"}
+,{"stream_name":"stdout","time":841.991324312,"data":"[vlog] tokyo_shibuya: 2500/2700 frames, 8621 detections so far\n"}
+,{"stream_name":"stdout","time":842.194665944,"data":"[vlog] tokyo_shibuya: 2500/2700 frames, 8621 detections so far\n"}
+,{"stream_name":"stdout","time":848.494541492,"data":"[vlog] tokyo_shibuya: 9535 detections, 481 tracks, 5 ID switches, flicker 33264/313861 frames (0.1060)\n"}
+,{"stream_name":"stdout","time":848.542670818,"data":"[vlog] wrote /kaggle/working/vlog_eval_025/vlog_eval.json\n"}
+,{"stream_name":"stdout","time":848.542704942,"data":"{\n"}
+,{"stream_name":"stdout","time":848.542712532,"data":"  \"n_detections\": 19115,\n"}
+,{"stream_name":"stdout","time":848.542718667,"data":"  \"dropped_oversize\": 129,\n"}
+,{"stream_name":"stdout","time":848.542724916,"data":"  \"tracks_formed\": 1359,\n"}
+,{"stream_name":"stdout","time":848.542729913,"data":"  \"id_switches\": 20,\n"}
+,{"stream_name":"stdout","time":848.542734782,"data":"  \"flicker_frames\": 67472,\n"}
+,{"stream_name":"stdout","time":848.542739912,"data":"  \"total_visible_frames\": 625411,\n"}
+,{"stream_name":"stdout","time":848.54275215,"data":"  \"flicker_rate\": 0.10788425531370571,\n"}
+,{"stream_name":"stdout","time":848.54275588,"data":"  \"any_face_visible_unblurred\": true,\n"}
+,{"stream_name":"stdout","time":848.542759281,"data":"  \"clips_with_visible_face\": 4\n"}
+,{"stream_name":"stdout","time":848.542762699,"data":"}\n"}
+,{"stream_name":"stdout","time":848.697743057,"data":"[vlog] tokyo_shibuya: 9535 detections, 481 tracks, 5 ID switches, flicker 33264/313861 frames (0.1060)\n"}
+,{"stream_name":"stdout","time":848.697786768,"data":"[vlog] wrote /kaggle/working/vlog_eval_025/vlog_eval.json\n"}
+,{"stream_name":"stdout","time":848.69779449,"data":"{\n"}
+,{"stream_name":"stdout","time":848.697800601,"data":"  \"n_detections\": 19115,\n"}
+,{"stream_name":"stdout","time":848.697807166,"data":"  \"dropped_oversize\": 129,\n"}
+,{"stream_name":"stdout","time":848.697813082,"data":"  \"tracks_formed\": 1359,\n"}
+,{"stream_name":"stdout","time":848.697818707,"data":"  \"id_switches\": 20,\n"}
+,{"stream_name":"stdout","time":848.697823712,"data":"  \"flicker_frames\": 67472,\n"}
+,{"stream_name":"stdout","time":848.697828527,"data":"  \"total_visible_frames\": 625411,\n"}
+,{"stream_name":"stdout","time":848.697833508,"data":"  \"flicker_rate\": 0.10788425531370571,\n"}
+,{"stream_name":"stdout","time":848.697838664,"data":"  \"any_face_visible_unblurred\": true,\n"}
+,{"stream_name":"stdout","time":848.697843754,"data":"  \"clips_with_visible_face\": 4\n"}
+,{"stream_name":"stdout","time":848.697857158,"data":"}\n"}
+,{"stream_name":"stdout","time":849.165472242,"data":"=== vlog eval — DECIDING test ===\n"}
+,{"stream_name":"stdout","time":849.165526418,"data":"flicker = frames inside a track's visible interval with NO blur (a recognisable face flashing unblurred). Over-blur is GOOD — the lower threshold is safer.\n"}
+,{"stream_name":"stdout","time":849.165562149,"data":"\n"}
+,{"stream_name":"stdout","time":849.165598172,"data":"--- cls-only @0.15 ---\n"}
+,{"stream_name":"stdout","time":849.165603756,"data":"flicker 144127/1393562 = 0.1034 | detections 42409 | tracks 2786 | ID switches 46 | dropped-oversize 260\n"}
+,{"stream_name":"stdout","time":849.165608708,"data":"ANY FACE VISIBLE UNBLURRED: True (4/4 clips)\n"}
+,{"stream_name":"stdout","time":849.165612632,"data":"  istanbul_istiklal: flicker 0.1130 (31338f, 706 events, max gap 2.0s) | visible-unblurred=True | dets 8557 | dropped 53\n"}
+,{"stream_name":"stdout","time":849.165616742,"data":"  london_oxford: flicker 0.1039 (42828f, 809 events, max gap 2.0s) | visible-unblurred=True | dets 10172 | dropped 12\n"}
+,{"stream_name":"stdout","time":849.165621231,"data":"  nyc_times_square: flicker 0.1152 (11538f, 452 events, max gap 2.0s) | visible-unblurred=True | dets 5074 | dropped 17\n"}
+,{"stream_name":"stdout","time":849.165625766,"data":"  tokyo_shibuya: flicker 0.0968 (58423f, 1146 events, max gap 2.0s) | visible-unblurred=True | dets 18606 | dropped 178\n"}
+,{"stream_name":"stdout","time":849.165630168,"data":"\n"}
+,{"stream_name":"stdout","time":849.165634097,"data":"--- cls-only @0.25 ---\n"}
+,{"stream_name":"stdout","time":849.165638363,"data":"flicker 67472/625411 = 0.1079 | detections 19115 | tracks 1359 | ID switches 20 | dropped-oversize 129\n"}
+,{"stream_name":"stdout","time":849.165642728,"data":"ANY FACE VISIBLE UNBLURRED: True (4/4 clips)\n"}
+,{"stream_name":"stdout","time":849.165646922,"data":"  istanbul_istiklal: flicker 0.1031 (10718f, 247 events, max gap 2.0s) | visible-unblurred=True | dets 3181 | dropped 0\n"}
+,{"stream_name":"stdout","time":849.165651456,"data":"  london_oxford: flicker 0.1139 (20472f, 395 events, max gap 2.0s) | visible-unblurred=True | dets 4652 | dropped 0\n"}
+,{"stream_name":"stdout","time":849.16565546,"data":"  nyc_times_square: flicker 0.1082 (3018f, 117 events, max gap 2.0s) | visible-unblurred=True | dets 1747 | dropped 0\n"}
+,{"stream_name":"stdout","time":849.165660283,"data":"  tokyo_shibuya: flicker 0.1060 (33264f, 662 events, max gap 2.0s) | visible-unblurred=True | dets 9535 | dropped 129\n"}
+,{"stream_name":"stdout","time":849.16566434,"data":"\n"}
+,{"stream_name":"stdout","time":849.165668309,"data":"RECOMMENDED THRESHOLD: 0.15 (flicker no worse + safer coverage)\n"}
+,{"stream_name":"stdout","time":849.165672656,"data":"=== demo frames (check London t19s first) ===\n"}
+,{"stream_name":"stdout","time":849.165677131,"data":"vlog_eval_015: 24 frames\n"}
+,{"stream_name":"stdout","time":849.165681496,"data":"  London t19s: ['london_oxford_t19s_after.jpg', 'london_oxford_t19s_before.jpg']\n"}
+,{"stream_name":"stdout","time":849.165686423,"data":"vlog_eval_025: 24 frames\n"}
+,{"stream_name":"stdout","time":849.165691614,"data":"  London t19s: ['london_oxford_t19s_after.jpg', 'london_oxford_t19s_before.jpg']\n"}
+,{"stream_name":"stdout","time":849.165696057,"data":"=== demo clips ===\n"}
+,{"stream_name":"stdout","time":849.169562741,"data":"-rw-r--r-- 1 root root 19M Nov 22 23:03 /kaggle/working/vlog_eval_015/demo_clip_london_oxford_10s.mp4\r\n"}
+,{"stream_name":"stdout","time":849.169597268,"data":"-rw-r--r-- 1 root root 22M Nov 22 23:10 /kaggle/working/vlog_eval_025/demo_clip_london_oxford_10s.mp4\r\n"}
+,{"stream_name":"stdout","time":849.273022687,"data":"[summary] wrote /kaggle/working/vlog_summary.json\n"}
+,{"stream_name":"stderr","time":852.715650236,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":852.715692935,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":852.90863824,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":852.908669918,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":853.818839609,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":853.918783219,"data":"[NbConvertApp] Writing 23787 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":857.158966186,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":857.81226144,"data":"[NbConvertApp] Writing 317813 bytes to __results__.html\n"}
+]

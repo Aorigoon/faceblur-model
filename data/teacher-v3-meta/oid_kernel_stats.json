@@ -1,0 +1,27 @@
+{
+  "images": 36914,
+  "boxes": 86870,
+  "boxes_per_image": 2.353,
+  "download_attempted": 40000,
+  "download_failed": 0,
+  "dropped_zero_detection": 3086,
+  "dropped_degenerate_box": 0,
+  "teacher_score_hist": {
+    "0.30-0.50": 22634,
+    "0.50-0.70": 19775,
+    "0.70-0.90": 35913,
+    "0.90-1.00": 8548
+  },
+  "teacher_conf": 0.3,
+  "mediapipe_version": "1.2.3",
+  "teacher_model_bytes": 1083786,
+  "images_bytes": 2068441600,
+  "max_dim": 640,
+  "jpeg_quality": 85,
+  "target_images": 40000,
+  "seed": 777,
+  "face_label_mid": "/m/0dzct",
+  "v1_excluded": 40000,
+  "pool_new_available": 291627,
+  "elapsed_seconds": 1204.8
+}

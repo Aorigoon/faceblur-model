@@ -1,0 +1,16 @@
+{
+  "verified": true,
+  "train_images": 77329,
+  "train_boxes": 430873,
+  "v4_train_images": 58739,
+  "crowd_train_images": 18590,
+  "val_images": 2000,
+  "val_boxes": 9024,
+  "oid_images": 40000,
+  "additions_images": 20000,
+  "miap_new_images": 35322,
+  "crowd_images": 18590,
+  "crowd_zip_md5": "f517fd28222b7f1d2546cbae8cad2ed1",
+  "data_dir": "/data/data-v5",
+  "note": "v5 staging in /data/data-v5 (v3 staging under /data/data untouched); zip parts deleted after verification; annotations/stats kept under /data/datasets/"
+}

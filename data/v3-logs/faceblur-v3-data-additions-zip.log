@@ -1,0 +1,14 @@
+[{"stream_name":"stdout","time":1.414540666,"data":"[07:40:37] input dir: /kaggle/input/notebooks/zainislamicstudio/faceblur-v3-data-additions-prep/faceblur-v3-data-additions\n"}
+,{"stream_name":"stdout","time":1.465332687,"data":"[07:40:37] input stats: {'images': 20000, 'images_miap': 20000, 'images_oid_extra': 0, 'boxes': 63889, 'download_attempted': 20000, 'download_failed': 0, 'dropped_no_valid_box': 0, 'images_bytes': 1130516271, 'total_bytes': 1145207978, 'max_dim': 640, 'jpeg_quality': 85, 'target_images': 20000, 'seed': 43, 'face_label_mid': '/m/0dzct', 'miap_pool_images': 24340, 'miap_pool_boxes': 78231, 'oid_extra_pool_images': 267287, 'oid_extra_pool_boxes': 833950, 'elapsed_seconds': 379.3}\n"}
+,{"stream_name":"stdout","time":2.438399615,"data":"[07:40:38] images found: 20000\n"}
+,{"stream_name":"stdout","time":703.519409339,"data":"[07:52:19]   zipped 10000/20000 (702s)\n"}
+,{"stream_name":"stdout","time":1423.339319229,"data":"[08:04:19]   zipped 20000/20000 (1422s)\n"}
+,{"stream_name":"stdout","time":1424.927532936,"data":"[08:04:20] zip entries: 20000, testzip bad file: None\n"}
+,{"stream_name":"stdout","time":1424.927990205,"data":"[08:04:20] DONE: 20000 images in 1.13 GB zip, 1424s total\n"}
+,{"stream_name":"stderr","time":1428.24363921,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1428.243682469,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1428.735641065,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1428.735674676,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1431.602777233,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1432.920926905,"data":"[NbConvertApp] Writing 289661 bytes to __results__.html\n"}
+]

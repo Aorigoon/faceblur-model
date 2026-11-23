@@ -1,0 +1,145 @@
+[tflite-local] 3222 images, 39111 faces, model faceblur-v5-int8.tflite
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+[export] loaded /home/hatch/workspace/faceblur-model/scratch/../modal-v5/output/best.pt (epoch 55, with_embed=False)
+[tflite-coverage] tflite out 8 -> torch out 8 (max diff 4.43e-01)
+[tflite-coverage] tflite out 7 -> torch out 7 (max diff 6.52e-01)
+[tflite-coverage] tflite out 6 -> torch out 6 (max diff 6.80e-01)
+[tflite-coverage] tflite out 2 -> torch out 2 (max diff 1.26e+00)
+[tflite-coverage] tflite out 1 -> torch out 1 (max diff 1.99e+00)
+[tflite-coverage] tflite out 0 -> torch out 0 (max diff 2.47e+00)
+[tflite-coverage] tflite out 3 -> torch out 3 (max diff 2.65e+01)
+[tflite-coverage] tflite out 4 -> torch out 4 (max diff 5.31e+01)
+[tflite-coverage] tflite out 5 -> torch out 5 (max diff 7.72e+01)
+[tflite-local] 25/3222, 2s
+[tflite-local] 50/3222, 4s
+[tflite-local] 75/3222, 5s
+[tflite-local] 100/3222, 7s
+[tflite-local] 125/3222, 9s
+[tflite-local] 150/3222, 10s
+[tflite-local] 175/3222, 12s
+[tflite-local] 200/3222, 14s
+[tflite-local] 225/3222, 16s
+[tflite-local] 250/3222, 18s
+[tflite-local] 275/3222, 19s
+[tflite-local] 300/3222, 21s
+[tflite-local] 325/3222, 23s
+[tflite-local] 350/3222, 25s
+[tflite-local] 375/3222, 26s
+[tflite-local] 400/3222, 28s
+[tflite-local] 425/3222, 30s
+[tflite-local] 450/3222, 31s
+[tflite-local] 475/3222, 33s
+[tflite-local] 500/3222, 35s
+[tflite-local] 525/3222, 36s
+[tflite-local] 550/3222, 38s
+[tflite-local] 575/3222, 39s
+[tflite-local] 600/3222, 41s
+[tflite-local] 625/3222, 43s
+[tflite-local] 650/3222, 45s
+[tflite-local] 675/3222, 46s
+[tflite-local] 700/3222, 48s
+[tflite-local] 725/3222, 50s
+[tflite-local] 750/3222, 52s
+[tflite-local] 775/3222, 53s
+[tflite-local] 800/3222, 55s
+[tflite-local] 825/3222, 57s
+[tflite-local] 850/3222, 59s
+[tflite-local] 875/3222, 60s
+[tflite-local] 900/3222, 62s
+[tflite-local] 925/3222, 64s
+[tflite-local] 950/3222, 65s
+[tflite-local] 975/3222, 67s
+[tflite-local] 1000/3222, 69s
+[tflite-local] 1025/3222, 70s
+[tflite-local] 1050/3222, 72s
+[tflite-local] 1075/3222, 74s
+[tflite-local] 1100/3222, 76s
+[tflite-local] 1125/3222, 77s
+[tflite-local] 1150/3222, 79s
+[tflite-local] 1175/3222, 81s
+[tflite-local] 1200/3222, 82s
+[tflite-local] 1225/3222, 84s
+[tflite-local] 1250/3222, 85s
+[tflite-local] 1275/3222, 87s
+[tflite-local] 1300/3222, 89s
+[tflite-local] 1325/3222, 90s
+[tflite-local] 1350/3222, 92s
+[tflite-local] 1375/3222, 94s
+[tflite-local] 1400/3222, 95s
+[tflite-local] 1425/3222, 97s
+[tflite-local] 1450/3222, 98s
+[tflite-local] 1475/3222, 100s
+[tflite-local] 1500/3222, 102s
+[tflite-local] 1525/3222, 103s
+[tflite-local] 1550/3222, 105s
+[tflite-local] 1575/3222, 107s
+[tflite-local] 1600/3222, 108s
+[tflite-local] 1625/3222, 110s
+[tflite-local] 1650/3222, 111s
+[tflite-local] 1675/3222, 113s
+[tflite-local] 1700/3222, 115s
+[tflite-local] 1725/3222, 117s
+[tflite-local] 1750/3222, 118s
+[tflite-local] 1775/3222, 120s
+[tflite-local] 1800/3222, 122s
+[tflite-local] 1825/3222, 123s
+[tflite-local] 1850/3222, 125s
+[tflite-local] 1875/3222, 127s
+[tflite-local] 1900/3222, 128s
+[tflite-local] 1925/3222, 130s
+[tflite-local] 1950/3222, 132s
+[tflite-local] 1975/3222, 133s
+[tflite-local] 2000/3222, 135s
+[tflite-local] 2025/3222, 137s
+[tflite-local] 2050/3222, 138s
+[tflite-local] 2075/3222, 140s
+[tflite-local] 2100/3222, 142s
+[tflite-local] 2125/3222, 143s
+[tflite-local] 2150/3222, 145s
+[tflite-local] 2175/3222, 146s
+[tflite-local] 2200/3222, 148s
+[tflite-local] 2225/3222, 150s
+[tflite-local] 2250/3222, 151s
+[tflite-local] 2275/3222, 153s
+[tflite-local] 2300/3222, 155s
+[tflite-local] 2325/3222, 156s
+[tflite-local] 2350/3222, 158s
+[tflite-local] 2375/3222, 160s
+[tflite-local] 2400/3222, 161s
+[tflite-local] 2425/3222, 163s
+[tflite-local] 2450/3222, 165s
+[tflite-local] 2475/3222, 166s
+[tflite-local] 2500/3222, 168s
+[tflite-local] 2525/3222, 170s
+[tflite-local] 2550/3222, 171s
+[tflite-local] 2575/3222, 173s
+[tflite-local] 2600/3222, 175s
+[tflite-local] 2625/3222, 177s
+[tflite-local] 2650/3222, 178s
+[tflite-local] 2675/3222, 180s
+[tflite-local] 2700/3222, 182s
+[tflite-local] 2725/3222, 183s
+[tflite-local] 2750/3222, 185s
+[tflite-local] 2775/3222, 187s
+[tflite-local] 2800/3222, 188s
+[tflite-local] 2825/3222, 190s
+[tflite-local] 2850/3222, 192s
+[tflite-local] 2875/3222, 193s
+[tflite-local] 2900/3222, 195s
+[tflite-local] 2925/3222, 196s
+[tflite-local] 2950/3222, 198s
+[tflite-local] 2975/3222, 200s
+[tflite-local] 3000/3222, 201s
+[tflite-local] 3025/3222, 203s
+[tflite-local] 3050/3222, 205s
+[tflite-local] 3075/3222, 206s
+[tflite-local] 3100/3222, 208s
+[tflite-local] 3125/3222, 210s
+[tflite-local] 3150/3222, 211s
+[tflite-local] 3175/3222, 213s
+[tflite-local] 3200/3222, 215s
+
+[tflite-local] 3222 images, 39111 faces, 216s total (0.07 s/img)
+  @0.15: coverage 0.9477 (37067/39111), IoU>0.1 0.4208, mean preds/img 27.54, no-pred images 1
+  @0.25: coverage 0.8372 (32743/39111), IoU>0.1 0.3297, mean preds/img 11.94, no-pred images 6
+[tflite-local] wrote eval/tflite_v5_full.json

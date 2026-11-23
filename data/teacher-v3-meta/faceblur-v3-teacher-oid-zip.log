@@ -1,0 +1,15 @@
+[{"stream_name":"stdout","time":1.206994818,"data":"[08:07:38] input dir: /kaggle/input/notebooks/zainislamicstudio/faceblur-v3-teacher-oid-pool/faceblur-v3-teacher-oid\n"}
+,{"stream_name":"stdout","time":1.316757354,"data":"[08:07:38] input stats: images=36914 boxes=86870 zero-drop=3086\n"}
+,{"stream_name":"stdout","time":3.197135121,"data":"[08:07:40] images found: 36914\n"}
+,{"stream_name":"stdout","time":563.533917361,"data":"[08:17:00]   zipped 10000/36914 (562s)\n"}
+,{"stream_name":"stdout","time":1137.386638202,"data":"[08:26:34]   zipped 20000/36914 (1136s)\n"}
+,{"stream_name":"stdout","time":1728.109141812,"data":"[08:36:25]   zipped 30000/36914 (1727s)\n"}
+,{"stream_name":"stdout","time":2141.794264755,"data":"[08:43:19] zip entries: 36914, testzip bad file: None\n"}
+,{"stream_name":"stdout","time":2141.794603714,"data":"[08:43:19] DONE: 36914 images in 2.07 GB zip, 2141s total\n"}
+,{"stream_name":"stderr","time":2144.555271252,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2144.555312528,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2144.917675156,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2144.917706195,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2146.831266357,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2148.057826301,"data":"[NbConvertApp] Writing 290894 bytes to __results__.html\n"}
+]
